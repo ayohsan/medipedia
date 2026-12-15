@@ -1,110 +1,26 @@
-# Medipedia - Application de conseils en médecine douce
+# Medipedia
 
-Medipedia est une application interactive qui permet d'explorer des conseils de médecine douce basés sur des informations extraites du **Canon de la Médecine d'Avicenne**. Grâce à un agent d'intelligence artificielle (IA), elle fournit des recommandations personnalisées sur des maladies, des plantes, des épices, des fruits et des légumes. L'application est entièrement déployée sur **GitHub Pages** pour une accessibilité rapide et fonctionne également en local.
+Moteur de recherche en français dans le **Livre II du Canon de la médecine d'Avicenne** (*al-Qānūn fī al-ṭibb*, XIᵉ siècle), consacré aux remèdes simples : plantes, épices, fruits, minéraux.
 
-## Fonctionnalités
+On cherche un remède (« miel », « زنجبيل ») ou un trouble (« toux », « maux de tête »), et l'on obtient des fiches avec :
+- le nom français et arabe ;
+- la nature selon la théorie des humeurs (chaud/froid, sec/humide, degré) ;
+- les usages décrits par Avicenne, classés par partie du corps ;
+- les précautions mentionnées dans le texte ;
+- la référence dans le livre.
 
-- **Conseils de médecine douce** : Obtenez des recommandations pour le traitement de maladies courantes.
-- **Utilisation des plantes, épices, fruits et légumes** : Découvrez comment utiliser certains éléments naturels pour améliorer votre bien-être.
-- **Recherche interactive** : Entrez un mot-clé (maladie, plante, épice, fruit, légume) pour obtenir des conseils spécifiques.
-- **Intégration d'une IA** : L'agent IA analyse les données et fournit des recommandations adaptées en fonction des informations disponibles dans le **Canon de la Médecine d'Avicenne**.
+**Texte historique, pas un avis médical.** Ne remplacez jamais un traitement ni l'avis d'un médecin ou d'un pharmacien par ces informations.
 
-## Déploiement sur GitHub Pages
+## Source
 
-L'application est déployée sur **GitHub Pages** pour une utilisation immédiate en ligne. Vous pouvez accéder à la version déployée en utilisant le lien suivant :
+Texte arabe : édition numérique du corpus [OpenITI](https://github.com/OpenITI/0450AH) (version Shamela 10706). Les fiches sont des résumés rédigés en français à partir du texte arabe, non des traductions littérales.
 
-[**Lien vers l'application GitHub Pages**](https://ayohsan.github.io/medipedia/)
+## Fonctionnement
 
-## Fonctionnement Local
+Site statique, sans serveur :
+- `index.html` : l'application ;
+- `data/simples.json` : les fiches (une par remède).
 
-### Prérequis
+Publication automatique sur GitHub Pages à chaque mise à jour de `main` (`.github/workflows/static.yml`).
 
-Avant de pouvoir exécuter l'application localement, vous devez avoir les outils suivants installés :
-
-- [Node.js](https://nodejs.org/)
-- **npm** (gestionnaire de paquets Node.js)
-- **Python** 
-- **Git LFS**
-
-### Installation
-
-1. Clonez le dépôt GitHub sur votre machine locale :
-
-   ```bash
-   git clone https://github.com/ayohsan/medipedia.git
-   cd medipedia
-   ```
-
-2. Installez les dépendances du projet :
-
-   ```bash
-   npm install
-   ```
-
-   Cette commande va installer toutes les dépendances nécessaires au fonctionnement du projet.
-
-3. Si vous avez des scripts Python, assurez-vous d'avoir installé les bibliothèques nécessaires. Consultez le dossier **`python_scripts/`** pour plus de détails.
-
-4. Télécharger les fichiers LFS :
-
-   ```bash
-   git lfs pull
-   ```
-
-### Démarrer l'application en local
-
-1. Démarrez un serveur local pour exécuter l'application :
-
-   ```bash
-   npm start
-   ```
-
-2. Une fois le serveur démarré, vous pouvez accéder à l'application via votre navigateur à l'adresse suivante :
-
-   ```
-   http://localhost:3000
-   ```
-
-### Exécution des scripts Python
-
-Si l'IA nécessite l'exécution de scripts Python, vous pouvez les trouver dans le dossier **`python_scripts/`**. Vous pouvez exécuter les scripts manuellement ou les intégrer à l'application via des appels API selon la configuration du projet.
-
-### Framework utilisé
-
-Ce projet utilise **NestJS** pour la gestion du backend, et **TypeScript** pour le développement du code source. Le front-end est construit avec des technologies modernes telles que **HTML**, **CSS** et **JavaScript**, avec une attention particulière portée à l'optimisation de la performance pour le déploiement sur GitHub Pages.
-
-### Dépendances
-
-- **Node.js** 
-- **npm** 
-- **NestJS** 
-- **Python**
- 
- ## Note importante
-Si vous rencontrez des erreurs liées au PDF, assurez-vous d'avoir :
-1. Installé Git LFS (`git lfs install`)
-2. Téléchargé les fichiers LFS (`git lfs pull`)
-
-## Configuration
-
-1. Copiez `.env.example` en `.env`
-2. Ajoutez votre clé API Hugging Face dans le fichier `.env`
- 
-## Contribution
-
-Les contributions à ce projet sont les bienvenues ! Si vous souhaitez contribuer, veuillez suivre ces étapes :
-
-1. Fork ce projet.
-2. Créez une nouvelle branche pour votre fonctionnalité (`git checkout -b feature/ma-nouvelle-fonctionnalité`).
-3. Ajoutez les modifications(`git add`)
-4. Committez vos modifications (`git commit -m "Ajoute une nouvelle fonctionnalité"`).
-5. Poussez sur votre fork (`git push origin feature/ma-nouvelle-fonctionnalité`).
-6. Créez une pull request.
-
-## Licence
-
-Ce projet est sous la licence MIT. Vous êtes libre de l'utiliser et de le modifier.
-
----
-*Développé avec ❤️ par Trafnosleep*
-
+Pour tester en local : `python3 -m http.server` puis ouvrir http://localhost:8000.
