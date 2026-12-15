@@ -1,0 +1,3213 @@
+[
+{
+"id": "gingembre",
+"fr": "Gingembre",
+"ar": "زنجبيل",
+"alias": [
+"zanjabil",
+"zingiber"
+],
+"lettre": "Zāy",
+"nature": "Chaud à la fin du 3e degré, sec au 2e, avec une humidité superflue.",
+"resume": "Racine au goût piquant proche du poivre, très parfumée. Elle chauffe lentement mais longtemps, à cause de son humidité.",
+"usages": [
+[
+"tete",
+"Améliore la mémoire et dégage les humidités de la tête et de la gorge."
+],
+[
+"yeux",
+"Éclaircit la vue voilée par l'humidité, en collyre ou en boisson."
+],
+[
+"digestion",
+"Aide à digérer, convient au foie et à l'estomac refroidis, assèche l'humidité de l'estomac, notamment celle laissée par les fruits."
+],
+[
+"bas",
+"Stimule le désir sexuel. Relâche légèrement le ventre (un autre médecin dit qu'il le resserre ; Avicenne précise qu'il aide quand le trouble vient d'une mauvaise digestion)."
+],
+[
+"poisons",
+"Utile contre le venin des bêtes venimeuses."
+]
+],
+"prec": ""
+},
+{
+"id": "miel",
+"fr": "Miel",
+"ar": "عسل",
+"alias": [
+"asal",
+"miel d'abeille"
+],
+"lettre": "ʿAyn",
+"nature": "Miel d'abeille : chaud et sec au 2e degré. Miel de canne : chaud au 1er degré.",
+"resume": "Le meilleur est franchement sucré, parfumé, un peu piquant et rougeâtre, épais et filant ; celui de printemps, puis d'été. Il déterge, ouvre les vaisseaux, dissout les humidités et empêche la putréfaction.",
+"usages": [
+[
+"peau",
+"En onction, tue poux et lentes ; avec du sel, sur les ecchymoses."
+],
+[
+"plaies",
+"Nettoie les ulcères sales et profonds ; cuit jusqu'à épaissir, il referme les plaies fraîches."
+],
+[
+"tete",
+"Tiède avec du sel, en gouttes dans l'oreille : la nettoie, assèche ses ulcères et fortifie l'ouïe."
+],
+[
+"yeux",
+"Éclaircit la vue."
+],
+[
+"poitrine",
+"En gargarisme et sur le palais, guérit les angines et soulage les amygdales."
+],
+[
+"digestion",
+"L'eau miellée fortifie l'estomac et ouvre l'appétit."
+],
+[
+"bas",
+"Non écumé, il gonfle et relâche le ventre ; écumé, beaucoup moins ; cuit dans l'eau, il fait davantage uriner."
+],
+[
+"poisons",
+"Tiédi avec de l'huile de rose, utile contre les morsures de bêtes, l'opium, la morsure de chien enragé et les champignons mortels."
+]
+],
+"prec": "Une variété de miel âcre, dont l'odeur fait éternuer, peut faire perdre la raison d'un coup avec des sueurs froides."
+},
+{
+"id": "cumin",
+"fr": "Cumin",
+"ar": "كمون",
+"alias": [
+"kammun",
+"cuminum"
+],
+"lettre": "Kāf",
+"nature": "Chaud au 2e degré, sec au 3e.",
+"resume": "Plusieurs variétés : de Kerman (noir, la plus forte), de Perse (jaune), de Syrie, nabatéenne ; sauvage ou cultivé, le sauvage étant plus piquant. Il réchauffe, chasse les vents, incise et dessèche.",
+"usages": [
+[
+"peau",
+"L'eau de cumin éclaircit le teint du visage ; en excès, il jaunit le teint."
+],
+[
+"plaies",
+"Cicatrise les plaies, surtout la variété sauvage."
+],
+[
+"tete",
+"Broyé dans du vinaigre et respiré, il arrête le saignement de nez."
+],
+[
+"yeux",
+"Mâché avec de l'huile, sur le ptérygion et l'ecchymose sous l'œil ; le suc du sauvage éclaircit la vue."
+],
+[
+"poitrine",
+"Avec du vinaigre coupé d'eau, soulage la respiration difficile ; utile aux palpitations de nature froide (Galien)."
+],
+[
+"bas",
+"Fragmente les calculs (surtout le sauvage), soulage l'urine au goutte-à-goutte, l'urine sanglante, les coliques et les ballonnements."
+],
+[
+"poisons",
+"Bu avec du vin contre les morsures de bêtes venimeuses."
+]
+],
+"prec": "Pris en grande quantité, il jaunit le teint."
+},
+{
+"id": "ail",
+"fr": "Ail",
+"ar": "ثوم",
+"alias": [
+"thum",
+"toum",
+"allium"
+],
+"lettre": "Thāʾ",
+"nature": "Chauffe et assèche du 3e au 4e degré ; l'ail sauvage davantage.",
+"resume": "Cultivé, ail-poireau ou sauvage (« ail du serpent », amer et astringent). Il dissout fortement les gaz, irrite la peau et protège des troubles dus aux changements d'eau.",
+"usages": [
+[
+"peau",
+"Sa cendre mêlée de miel sur le vitiligo et la pelade."
+],
+[
+"plaies",
+"Sa cendre au miel sur les dartres et la gale ulcérée ; il ouvre les abcès internes."
+],
+[
+"articulations",
+"En lavement, utile contre la sciatique."
+],
+[
+"tete",
+"Cuit ou grillé, il calme la douleur dentaire ; sa décoction en bain de bouche aussi."
+],
+[
+"poitrine",
+"Cuit, il éclaircit la gorge, soulage la toux ancienne et les douleurs de poitrine dues au froid."
+],
+[
+"digestion",
+"Utile contre l'hydropisie, notamment en plat avec olives et carottes."
+],
+[
+"bas",
+"En bain de siège, fait uriner et venir les règles ; avec de l'eau miellée, chasse le phlegme et les vers."
+],
+[
+"poisons",
+"Bu avec du vin contre les piqûres et les morsures de serpent : « nous l'avons expérimenté », écrit Avicenne."
+]
+],
+"prec": "Donne des maux de tête, affaiblit la vue et peut faire apparaître des boutons aux yeux ; irrite la peau."
+},
+{
+"id": "nigelle",
+"fr": "Nigelle (cumin noir)",
+"ar": "شونيز",
+"alias": [
+"shuniz",
+"habba sawda",
+"graine noire",
+"nigella"
+],
+"lettre": "Shīn",
+"nature": "Chaude et sèche au 3e degré.",
+"resume": "Graine piquante qui incise le phlegme, déterge et dissout les vents et ballonnements.",
+"usages": [
+[
+"peau",
+"Enlève certaines verrues et taches, et s'emploie contre le vitiligo."
+],
+[
+"plaies",
+"Avec du vinaigre, sur les ulcères phlegmatiques et la gale ulcérée ; résout les tumeurs dures."
+],
+[
+"tete",
+"Grillée dans un sachet de lin et respirée, contre le rhume ; en enduit sur le front, contre la céphalée froide ; contre les maux de tête anciens et la paralysie faciale."
+],
+[
+"yeux",
+"Prisée avec de l'huile d'iris, freine le début de la cataracte."
+],
+[
+"poitrine",
+"Avec du natron, soulage la respiration difficile en position couchée."
+],
+[
+"bas",
+"Tue les vers et le ténia, même appliquée sur le nombril ; fait venir les règles."
+],
+[
+"fievres",
+"Dissipe les fièvres phlegmatiques et mélancoliques."
+],
+[
+"poisons",
+"Sa fumée fait fuir les insectes ; utile contre la piqûre de tarentule."
+]
+],
+"prec": "Certains disent qu'en prendre beaucoup peut tuer."
+},
+{
+"id": "grenade",
+"fr": "Grenade",
+"ar": "رمان",
+"alias": [
+"rumman",
+"grenadier"
+],
+"lettre": "Rāʾ",
+"nature": "Douce : froide et humide au 1er degré. Acide : froide et sèche au 2e.",
+"resume": "L'acide calme la bile jaune ; toutes les variétés sont à la fois détersives et astringentes. Fruit peu nourrissant mais de bonne humeur.",
+"usages": [
+[
+"plaies",
+"Les pépins au miel sur les ulcères malins et le panaris ; les calices, surtout brûlés, sur les plaies."
+],
+[
+"tete",
+"Pépins au miel contre la douleur d'oreille et les aphtes ; le sirop et le rob, surtout acides, contre la gueule de bois."
+],
+[
+"yeux",
+"Le suc acide au miel contre le ptérygion ; le suc doux au miel contre l'échauffement des yeux."
+],
+[
+"poitrine",
+"L'acide irrite la gorge, la douce l'adoucit ; utile aux palpitations ; pépins dans l'eau de pluie contre le crachement de sang."
+],
+[
+"digestion",
+"L'aigre-douce est la meilleure pour l'estomac et calme son inflammation ; l'acide lui nuit ; elle calme les envies des femmes enceintes."
+],
+[
+"bas",
+"Fait uriner, l'acide davantage ; utile contre la diarrhée bilieuse."
+],
+[
+"fievres",
+"L'aigre-douce aide dans les fièvres et l'inflammation ; la douce nuit souvent dans les fièvres chaudes."
+]
+],
+"prec": "La grenade acide fatigue l'estomac et les intestins."
+},
+{
+"id": "rose",
+"fr": "Rose",
+"ar": "ورد",
+"alias": [
+"ward",
+"eau de rose",
+"huile de rose"
+],
+"lettre": "Wāw",
+"nature": "Froide au 1er degré, sèche au début du 2e (Galien et Avicenne) ; plus astringente et froide une fois sèche.",
+"resume": "Elle assèche plus qu'elle ne resserre, ouvre, déterge et calme la bile ; elle fortifie les organes internes. Graines et cœur de la fleur sont les plus astringents.",
+"usages": [
+[
+"peau",
+"Au hammam, corrige l'odeur de transpiration."
+],
+[
+"plaies",
+"Utile aux ulcères et aux irritations des plis et de l'entrecuisse ; aide la chair à repousser."
+],
+[
+"tete",
+"Fraîche ou en décoction, calme le mal de tête ; ses graines raffermissent les gencives."
+],
+[
+"yeux",
+"Calme la douleur oculaire due à la chaleur ; en collyre pour les paupières épaissies."
+],
+[
+"poitrine",
+"L'eau de rose bue contre l'évanouissement ; son suc contre le crachement de sang."
+],
+[
+"digestion",
+"Bonne pour le foie et l'estomac ; confite au miel, elle fortifie l'estomac et aide la digestion ; l'huile de rose éteint l'inflammation de l'estomac."
+],
+[
+"bas",
+"En onction contre la douleur anale et celle de l'utérus due à la chaleur ; en lavement pour les ulcères intestinaux."
+]
+],
+"prec": "Provoque souvent le rhume chez certains ; fraîche et en quantité, elle peut être laxative."
+},
+{
+"id": "camomille",
+"fr": "Camomille",
+"ar": "بابونج",
+"alias": [
+"babunaj",
+"babounej",
+"matricaire"
+],
+"lettre": "Bāʾ",
+"nature": "Chaude, d'une chaleur douce « comme celle de l'huile » (Galien).",
+"resume": "Elle ouvre, subtilise et relâche, et dissout sans attirer les humeurs : c'est, dit Avicenne, sa propriété unique parmi les remèdes.",
+"usages": [
+[
+"plaies",
+"Calme les tumeurs chaudes et ramollit les duretés modérées."
+],
+[
+"articulations",
+"Détend les contractures, fortifie les nerfs ; le meilleur remède de la fatigue, car sa chaleur ressemble à celle du vivant."
+],
+[
+"tete",
+"Fortifie le cerveau, soulage la céphalée froide et les aphtes."
+],
+[
+"yeux",
+"En cataplasme pour la fistule lacrymale, l'ophtalmie et les démangeaisons."
+],
+[
+"poitrine",
+"Facilite l'expectoration."
+],
+[
+"digestion",
+"Fait passer la jaunisse."
+],
+[
+"bas",
+"Fait uriner, aide à évacuer les calculs ; en compresses sur la vessie douloureuse ; fait venir les règles."
+],
+[
+"fievres",
+"Huile de camomille en friction dans les fièvres périodiques ; pour les fièvres anciennes peu aiguës."
+]
+],
+"prec": "Elle fait expulser le fœtus et le placenta : à proscrire pendant la grossesse. Substitut indiqué : l'armoise (qaysum)."
+},
+{
+"id": "fenugrec",
+"fr": "Fenugrec",
+"ar": "حلبة",
+"alias": [
+"hulba",
+"helba",
+"trigonella"
+],
+"lettre": "Ḥāʾ",
+"nature": "Chaud à la fin du 1er degré, sec, avec une humidité étrangère.",
+"resume": "Sa chaleur douce et sa viscosité le rendent maturatif et émollient ; son suc nourricier est de mauvaise qualité.",
+"usages": [
+[
+"peau",
+"Son huile avec du myrte pour les cheveux et les cicatrices ; son mucilage contre les crevasses dues au froid ; entre dans les remèdes du teint et des odeurs corporelles."
+],
+[
+"plaies",
+"Résout les tumeurs phlegmatiques et dures ; sa farine sur les tumeurs chaudes non enflammées."
+],
+[
+"tete",
+"En lavage, nettoie les pellicules."
+],
+[
+"yeux",
+"Sa décoction soigne la tache de sang dans l'œil."
+],
+[
+"poitrine",
+"Éclaircit la voix, adoucit la gorge, calme la toux et l'asthme, surtout cuit avec du miel, des dattes ou des figues."
+],
+[
+"digestion",
+"Avec du natron en cataplasme sur la rate ; au vinaigre pour l'estomac faible."
+],
+[
+"bas",
+"En bain de siège pour l'utérus douloureux ; en décoction contre la dysenterie et la diarrhée ; aide les hémorroïdes ; fait uriner."
+]
+],
+"prec": "Peut donner des maux de tête et des nausées ; donne une odeur à l'urine et à la sueur."
+},
+{
+"id": "safran",
+"fr": "Safran",
+"ar": "زعفران",
+"alias": [
+"zaafaran",
+"crocus"
+],
+"lettre": "Zāy",
+"nature": "Chaud au 2e degré, sec au 1er.",
+"resume": "Le meilleur est frais, de belle couleur, très parfumé, avec peu de blanc. Astringent, résolutif, maturatif ; il fortifie les viscères.",
+"usages": [
+[
+"peau",
+"Bu, il embellit le teint."
+],
+[
+"plaies",
+"Résout les tumeurs ; en enduit sur l'érysipèle."
+],
+[
+"tete",
+"Contre la gueule de bois et la tumeur chaude de l'oreille ; il fait dormir."
+],
+[
+"yeux",
+"Éclaircit la vue, arrête les écoulements vers l'œil, dissipe le voile."
+],
+[
+"poitrine",
+"Fortifie et réjouit le cœur ; facilite la respiration."
+],
+[
+"digestion",
+"Fortifie l'estomac, le foie et la rate, mais donne la nausée et coupe l'appétit."
+],
+[
+"bas",
+"Stimule le désir, fait uriner, aide contre la dureté de l'utérus."
+]
+],
+"prec": "Donne des maux de tête et brouille les sens ; dans le vin il enivre jusqu'au délire. Avicenne rapporte qu'une forte dose peut tuer « par excès de joie ». Substituts : costus, écorce de cannelle."
+},
+{
+"id": "melilot",
+"fr": "Mélilot (couronne royale)",
+"ar": "إكليل الملك",
+"alias": [
+"iklil al-malik",
+"melilotus"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec au 1er degré ; plutôt tempéré.",
+"resume": "Fleur jaunâtre en croissant, un peu astringente et résolutive : elle fait mûrir les tumeurs et calme les douleurs.",
+"usages": [
+[
+"plaies",
+"Sur les tumeurs chaudes et dures, surtout avec du vin cuit ; sur les ulcères humides."
+],
+[
+"tete",
+"En cataplasme ou en gouttes, calme tumeur et douleur d'oreille ; en lotion, apaise la céphalée."
+],
+[
+"yeux",
+"En cataplasme sur les tumeurs des yeux."
+],
+[
+"bas",
+"Sur les tumeurs de l'anus et des testicules ; sa décoction bue fait uriner et venir les règles."
+]
+],
+"prec": "Sa décoction fait expulser le fœtus : à éviter pendant la grossesse.",
+"key": "0.0"
+},
+{
+"id": "anis",
+"fr": "Anis",
+"ar": "أنيسون",
+"alias": [
+"anisun",
+"anis vert",
+"pimpinella"
+],
+"lettre": "Alif",
+"nature": "Chaud au 2e degré, sec au 3e (Galien).",
+"resume": "Graine proche du fenouil, plus douce et meilleure. Elle ouvre, calme les douleurs, fait transpirer et chasse les vents, surtout grillée.",
+"usages": [
+[
+"tete",
+"Inhalé en fumigation, calme le mal de tête et le vertige ; avec huile de rose dans l'oreille, après un choc."
+],
+[
+"yeux",
+"Utile contre le voile ancien de l'œil."
+],
+[
+"poitrine",
+"Fait venir le lait."
+],
+[
+"digestion",
+"Calme la soif due aux humidités salées, débouche le foie et la rate."
+],
+[
+"bas",
+"Fait uriner et venir les règles, stimule le désir, débouche reins et vessie."
+],
+[
+"fievres",
+"Utile dans les fièvres anciennes."
+],
+[
+"poisons",
+"Protège contre poisons et venins."
+]
+],
+"prec": "",
+"key": "0.1"
+},
+{
+"id": "absinthe",
+"fr": "Absinthe",
+"ar": "أفسنتين",
+"alias": [
+"afsantin",
+"armoise absinthe",
+"artemisia absinthium"
+],
+"lettre": "Alif",
+"nature": "Chaude au 1er degré, sèche au 2e (selon l'avis le plus juste).",
+"resume": "Herbe amère, astringente et piquante, dont il existe plusieurs variétés (de Suse et de Tarse les meilleures). Elle ouvre et resserre ; elle protège même les étoffes des mites et le papier des souris.",
+"usages": [
+[
+"peau",
+"Embellit le teint, aide contre la pelade et les cernes violacés."
+],
+[
+"tete",
+"Contre la douleur et les humidités de l'oreille, l'angine, et bue avant le vin contre l'ivresse."
+],
+[
+"yeux",
+"Contre l'ophtalmie ancienne et le voile de l'œil."
+],
+[
+"digestion",
+"Rend l'appétit, fortifie l'estomac, soigne la jaunisse, l'hydropisie et la rate ; tue les vers."
+],
+[
+"bas",
+"Fait fortement uriner et venir les règles ; aide les hémorroïdes."
+],
+[
+"fievres",
+"Utile dans les fièvres anciennes."
+],
+[
+"poisons",
+"Contre la piqûre de scorpion, la ciguë et les champignons toxiques."
+]
+],
+"prec": "Son suc fatigue l'estomac et peut donner mal à la tête. Substituts : germandrée ou armoise.",
+"key": "0.2"
+},
+{
+"id": "myrte",
+"fr": "Myrte",
+"ar": "آس",
+"alias": [
+"as",
+"myrtus"
+],
+"lettre": "Alif",
+"nature": "Plutôt froid au 1er degré, sec vers le 2e ; très astringent.",
+"resume": "Arbuste amer, âpre et un peu sucré. Il arrête la diarrhée, la sueur et toute hémorragie ; en friction au hammam, il fortifie le corps.",
+"usages": [
+[
+"peau",
+"Fortifie la racine des cheveux, les allonge et les noircit ; réduit l'odeur des aisselles, les taches du visage."
+],
+[
+"plaies",
+"Calme tumeurs chaudes, érysipèle, brûlures ; ses fruits cuits dans le vin guérissent les ulcères des mains et des pieds."
+],
+[
+"articulations",
+"Utile dans le relâchement des articulations ; sa décoction aide les fractures à se consolider."
+],
+[
+"tete",
+"Arrête le saignement de nez, assèche les ulcères de la tête et de l'oreille, raffermit les gencives, calme la céphalée forte."
+],
+[
+"yeux",
+"Calme l'ophtalmie."
+],
+[
+"poitrine",
+"Fortifie le cœur, calme les palpitations et la toux ; contre le crachement de sang."
+],
+[
+"digestion",
+"Fortifie l'estomac."
+],
+[
+"bas",
+"Calme la brûlure urinaire, arrête diarrhée et règles trop abondantes ; aide les hémorroïdes."
+],
+[
+"poisons",
+"Contre la tarentule et le scorpion."
+]
+],
+"prec": "",
+"key": "0.3"
+},
+{
+"id": "acacia",
+"fr": "Acacia (suc d'acacia)",
+"ar": "أقاقيا",
+"alias": [
+"aqaqia",
+"acacia nilotica"
+],
+"lettre": "Alif",
+"nature": "Lavé : froid, sec au 2e degré ; non lavé : froid au 1er, sec vers le 3e.",
+"resume": "Suc séché des feuilles et des gousses de l'acacia d'Égypte, très astringent. Le meilleur est vert sombre, dense et parfumé.",
+"usages": [
+[
+"peau",
+"Noircit les cheveux, embellit le teint, soigne les crevasses dues au froid."
+],
+[
+"plaies",
+"Avec du blanc d'œuf sur les brûlures et les tumeurs chaudes ; contre le panaris."
+],
+[
+"articulations",
+"Prévient le relâchement des articulations."
+],
+[
+"tete",
+"Contre les ulcères de la bouche."
+],
+[
+"yeux",
+"Fortifie la vue, calme l'ophtalmie et la rougeur."
+],
+[
+"bas",
+"Resserre le ventre (boisson, lavement), contre la diarrhée sanglante, les pertes utérines et la descente de l'anus ou de l'utérus."
+]
+],
+"prec": "",
+"key": "0.4"
+},
+{
+"id": "scille",
+"fr": "Scille (oignon de mer)",
+"ar": "أشقيل",
+"alias": [
+"ishqil",
+"unsul",
+"oignon marin",
+"urginea"
+],
+"lettre": "Alif",
+"nature": "Très chaude et piquante (degré non précisé).",
+"resume": "Bulbe âcre qui tue les rats. Il attire le sang en surface, incise fortement les humeurs épaisses ; grillé ou cuit, il perd de sa force. Son vinaigre fortifie le corps faible.",
+"usages": [
+[
+"peau",
+"Enlève les verrues, fait repousser les cheveux dans la pelade, soigne les crevasses du talon."
+],
+[
+"articulations",
+"Contre les douleurs des nerfs et articulations, la paralysie, la sciatique."
+],
+[
+"tete",
+"Contre l'épilepsie et la mélancolie ; son vinaigre raffermit les dents qui bougent."
+],
+[
+"yeux",
+"Aiguise la vue."
+],
+[
+"poitrine",
+"Très utile contre l'asthme, la toux ancienne et l'enrouement."
+],
+[
+"digestion",
+"Utile pour la rate dure, fortifie l'estomac et la digestion."
+],
+[
+"bas",
+"Fait fortement uriner et venir les règles ; évacue les humeurs épaisses ; contre les coliques."
+],
+[
+"poisons",
+"Antidote des venins ; cuite au vinaigre en cataplasme sur la morsure de vipère."
+]
+],
+"prec": "Brûle et ulcère la peau ; nuit aux ulcères internes ; peut faire avorter. Une variété est mortelle.",
+"key": "0.5"
+},
+{
+"id": "schnanthe",
+"fr": "Schœnanthe (paille de La Mecque)",
+"ar": "إذخر وفقاحه",
+"alias": [
+"idhkhir",
+"jonc odorant",
+"cymbopogon schoenanthus"
+],
+"lettre": "Alif",
+"nature": "Variable : la variété des marais est froide ; la variété arabe tend vers le chaud au 2e degré.",
+"resume": "Graminée parfumée ; sa fleur (fuqqah) rappelle la rose. Elle est astringente, mûrit et ramollit, ouvre les vaisseaux et calme les douleurs internes, surtout de l'utérus.",
+"usages": [
+[
+"plaies",
+"Résout les tumeurs chaudes et les duretés internes ; son huile soulage les démangeaisons."
+],
+[
+"articulations",
+"Contre les spasmes ; son huile dissipe la fatigue."
+],
+[
+"tete",
+"Alourdit la tête ; la variété épaisse fait dormir."
+],
+[
+"digestion",
+"La racine fortifie l'estomac, ouvre l'appétit, calme la nausée ; la fleur soulage estomac et foie enflammés."
+],
+[
+"bas",
+"Bain de siège pour l'utérus enflammé ; les graines fragmentent les calculs ; arrête les pertes de sang ; contre l'hydropisie."
+],
+[
+"poitrine",
+"Sa fleur arrête le crachement de sang."
+],
+[
+"poisons",
+"Ses jeunes feuilles en cataplasme contre les piqûres."
+]
+],
+"prec": "",
+"key": "0.6"
+},
+{
+"id": "asaret",
+"fr": "Asaret (nard sauvage)",
+"ar": "أسارون",
+"alias": [
+"asarun",
+"asarum europaeum"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec au 3e degré.",
+"resume": "Racine noueuse et parfumée qui pique la langue, de même force que l'acore. Elle ouvre et calme toutes les douleurs internes.",
+"usages": [
+[
+"articulations",
+"Contre la sciatique et les douleurs anciennes des hanches."
+],
+[
+"yeux",
+"Contre l'épaississement de la cornée."
+],
+[
+"digestion",
+"Très utile pour les obstructions et la dureté du foie, la jaunisse, l'hydropisie et la rate."
+],
+[
+"bas",
+"Fait uriner et venir les règles, fortifie vessie et reins, purge le ventre et augmente le sperme."
+]
+],
+"prec": "Purgatif puissant, comparable à l'hellébore blanc.",
+"key": "0.6b"
+},
+{
+"id": "sarcocolle",
+"fr": "Sarcocolle",
+"ar": "أنزروت",
+"alias": [
+"anzarut",
+"sarcocolla"
+],
+"lettre": "Alif",
+"nature": "Chaude au 2e degré, sèche au 1er (selon certains, très chaude).",
+"resume": "Gomme amère d'un arbuste épineux de Perse. Elle colle et referme les plaies sans les irriter : on la met dans les onguents.",
+"usages": [
+[
+"plaies",
+"Calme toutes les tumeurs en cataplasme ; ronge la chair morte, referme les plaies fraîches, aide les entorses."
+],
+[
+"tete",
+"Sur une mèche au miel dans l'oreille douloureuse."
+],
+[
+"yeux",
+"Contre l'ophtalmie, la chassie et les écoulements de l'œil ; enlève les poussières."
+],
+[
+"bas",
+"Évacue le phlegme épais, notamment des hanches et des articulations."
+]
+],
+"prec": "",
+"key": "0.7"
+},
+{
+"id": "genevrier",
+"fr": "Genévrier (baies)",
+"ar": "أبهل",
+"alias": [
+"abhal",
+"arar",
+"juniperus"
+],
+"lettre": "Alif",
+"nature": "Très chaud et sec.",
+"resume": "Baies sombres et piquantes du genévrier. Très résolutif et desséchant, un peu astringent ; il entre dans les huiles chauffantes.",
+"usages": [
+[
+"plaies",
+"Sa poudre au miel contre les ulcères rongeants et putrides."
+],
+[
+"tete",
+"Les baies chauffées dans l'huile, en gouttes, contre la surdité."
+]
+],
+"prec": "Fait uriner le sang et avorter, bu ou en fumigation : interdit pendant la grossesse. Trop irritant pour cicatriser.",
+"key": "0.8"
+},
+{
+"id": "lichen",
+"fr": "Lichen (usnée)",
+"ar": "أشنة",
+"alias": [
+"ushna",
+"mousse d'arbre",
+"usnea"
+],
+"lettre": "Alif",
+"nature": "Légèrement froid, astringence modérée (d'autres le disent chaud au 1er).",
+"resume": "Fines écorces parfumées qui poussent sur le chêne, le pin et le noyer ; la blanche est la meilleure. Astringent, résolutif et émollient.",
+"usages": [
+[
+"plaies",
+"Calme les tumeurs chaudes, résout les duretés."
+],
+[
+"articulations",
+"Entre dans les huiles contre la fatigue ; résout la raideur des articulations."
+],
+[
+"tete",
+"Macéré dans le vin, fait dormir."
+],
+[
+"yeux",
+"Éclaircit la vue."
+],
+[
+"poitrine",
+"Utile contre les palpitations."
+],
+[
+"digestion",
+"Arrête les vomissements, fortifie l'estomac, dissipe ses ballonnements, aide le foie faible."
+],
+[
+"bas",
+"Débouche l'utérus, calme ses douleurs en bain de siège, fait venir les règles."
+]
+],
+"prec": "",
+"key": "0.9"
+},
+{
+"id": "onyx-odorant",
+"fr": "Onyx odorant (ongle parfumé)",
+"ar": "أظفار الطيب",
+"alias": [
+"azfar al-tib",
+"unguis odoratus"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec au 2e degré, presque au 3e.",
+"resume": "Opercules de coquillages de la mer Rouge et de l'océan Indien, parfumés, utilisés en fumigation.",
+"usages": [
+[
+"tete",
+"Sa fumée est utile contre l'épilepsie."
+],
+[
+"bas",
+"Sa fumigation ranime la femme atteinte d'« étouffement de l'utérus » ; bu au vinaigre, relâche le ventre."
+]
+],
+"prec": "",
+"key": "0.10"
+},
+{
+"id": "presure",
+"fr": "Présure",
+"ar": "أنفحة",
+"alias": [
+"anfaha",
+"caillette"
+],
+"lettre": "Alif",
+"nature": "Desséchante et incisive.",
+"resume": "Ferment tiré de l'estomac des jeunes animaux (celle du lièvre est la meilleure). Elle dissout ce qui est coagulé (sang, lait caillé) et coagule ce qui est liquide.",
+"usages": [
+[
+"tete",
+"Bue, utile contre l'épilepsie."
+],
+[
+"poitrine",
+"Dissout le sang caillé dans le poumon."
+],
+[
+"digestion",
+"Bue au vinaigre, dissout le lait caillé et le sang caillé dans l'estomac."
+],
+[
+"bas",
+"Placée après les règles, aiderait à concevoir ; contre l'« étouffement de l'utérus » et les ulcères intestinaux."
+],
+[
+"poisons",
+"Toutes sont considérées comme contrepoisons, notamment contre la ciguë."
+]
+],
+"prec": "Mauvaise pour l'estomac.",
+"key": "0.11"
+},
+{
+"id": "amla",
+"fr": "Amla (groseille indienne)",
+"ar": "أملج",
+"alias": [
+"amlaj",
+"emblica",
+"phyllanthus emblica"
+],
+"lettre": "Alif",
+"nature": "Sec, peu froid (les avis divergent).",
+"resume": "Fruit connu, souvent confit ; trempé dans le lait, on l'appelle shir-amlaj. Il éteint la chaleur du sang.",
+"usages": [
+[
+"peau",
+"Fortifie la racine des cheveux et les noircit."
+],
+[
+"articulations",
+"Très bon pour les nerfs et les articulations."
+],
+[
+"yeux",
+"Fortifie les yeux."
+],
+[
+"poitrine",
+"Fortifie et aiguise le cœur, aide la compréhension."
+],
+[
+"digestion",
+"Fortifie et tonifie l'estomac, calme soif et vomissements, ouvre l'appétit."
+],
+[
+"bas",
+"Stimule le désir ; confit, il relâche doucement le ventre ; aide les hémorroïdes."
+]
+],
+"prec": "",
+"key": "0.12"
+},
+{
+"id": "camomille-des-champs",
+"fr": "Camomille des champs (chrysanthème)",
+"ar": "أقحوان",
+"alias": [
+"uqhuwan",
+"anthemis"
+],
+"lettre": "Alif",
+"nature": "Chaude au 3e degré, sèche au 2e.",
+"resume": "Fleurs blanches ou blondes à cœur jaune, d'odeur forte. Elle réchauffe, fait mûrir, ouvre les obstructions et fait transpirer.",
+"usages": [
+[
+"tete",
+"Respirée fraîche, fait dormir ; son huile soulage l'oreille."
+],
+[
+"articulations",
+"En compresse sur les nerfs tordus."
+],
+[
+"plaies",
+"Contre les fistules, les ulcères malins et les plaies des nerfs ; résout les tumeurs froides."
+],
+[
+"poitrine",
+"Sèche, avec de l'oxymel, contre l'asthme."
+],
+[
+"bas",
+"Fait fortement uriner et venir les règles, fragmente les calculs, dissout le sang caillé dans la vessie ; aide hémorroïdes et coliques ; amollit la rate dure."
+]
+],
+"prec": "Fait venir les règles avec force : prudence pendant la grossesse.",
+"key": "0.13"
+},
+{
+"id": "souci",
+"fr": "Souci (adhariyun)",
+"ar": "أذريون",
+"alias": [
+"adhariyun",
+"calendula"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec au 3e degré.",
+"resume": "Plante dont Avicenne retient surtout l'usage contre la pelade et les venins.",
+"usages": [
+[
+"peau",
+"Broyé au vinaigre contre la pelade."
+],
+[
+"articulations",
+"Sa cendre au vinaigre sur la sciatique."
+],
+[
+"poisons",
+"Utile contre tous les poisons, surtout les piqûres."
+]
+],
+"prec": "La variété de montagne, appliquée par la femme, ferait avorter aussitôt (Dioscoride).",
+"key": "0.14"
+},
+{
+"id": "styrax",
+"fr": "Styrax",
+"ar": "اصطرك",
+"alias": [
+"istarak",
+"styrax"
+],
+"lettre": "Alif",
+"nature": "Chaud au 3e degré, sec au 1er.",
+"resume": "Résine parfumée proche du liquidambar ; sa fumée remplace l'encens. Elle réchauffe, mûrit et amollit beaucoup.",
+"usages": [
+[
+"articulations",
+"Entre dans les remèdes contre la fatigue."
+],
+[
+"tete",
+"Contre le rhume et les écoulements de la tête."
+],
+[
+"poitrine",
+"Contre la toux, l'enrouement et l'extinction de voix."
+],
+[
+"bas",
+"Son huile assouplit l'utérus durci, fait venir les règles."
+]
+],
+"prec": "Alourdit la tête, endort et peut donner mal de tête.",
+"key": "0.15"
+},
+{
+"id": "antimoine",
+"fr": "Antimoine (kohl)",
+"ar": "إثمد",
+"alias": [
+"ithmid",
+"stibine",
+"khol"
+],
+"lettre": "Alif",
+"nature": "Froid au 1er degré, sec au 2e.",
+"resume": "Minerai brillant qui se brise facilement. Il resserre et dessèche sans brûler et arrête les saignements.",
+"usages": [
+[
+"plaies",
+"Nettoie les ulcères, ronge les chairs en excès, aide à cicatriser ; avec de la graisse fraîche sur les brûlures."
+],
+[
+"tete",
+"Arrête certains saignements de nez."
+],
+[
+"yeux",
+"Préserve la santé des yeux et nettoie leurs ulcères."
+],
+[
+"bas",
+"En application, contre les pertes de sang de l'utérus."
+]
+],
+"prec": "",
+"key": "0.16"
+},
+{
+"id": "bois-d-aloes-tachete",
+"fr": "Bois d'aloès tacheté (aghlajun)",
+"ar": "أغلاجون",
+"alias": [
+"aghlajun"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Bois dur et parfumé venu d'Inde, à l'écorce bigarrée.",
+"usages": [
+[
+"peau",
+"Mâché ou en bain de bouche, parfume l'haleine ; en poudre sur le corps."
+],
+[
+"digestion",
+"Contre la glaire de l'estomac, les douleurs du foie et du côté."
+],
+[
+"bas",
+"Contre les ulcères intestinaux et les coliques (Dioscoride)."
+]
+],
+"prec": "",
+"key": "0.17"
+},
+{
+"id": "cuscute-du-thym",
+"fr": "Cuscute du thym (épithyme)",
+"ar": "أفتيمون",
+"alias": [
+"aftimun",
+"epithymum"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec au 3e degré (Galien).",
+"resume": "Graines, fleurs et tiges fines d'une plante piquante parasite du thym ; la meilleure vient de Crète. Elle dissipe les ballonnements, convient aux personnes âgées et chasse les maladies de l'humeur noire.",
+"usages": [
+[
+"articulations",
+"Contre les spasmes."
+],
+[
+"tete",
+"Contre la mélancolie et l'épilepsie."
+],
+[
+"bas",
+"Évacue fortement l'humeur noire et le phlegme."
+]
+],
+"prec": "Indispose et fait vomir les tempéraments bilieux ; donne soif.",
+"key": "0.18"
+},
+{
+"id": "lavande-stechade",
+"fr": "Lavande stéchade",
+"ar": "أسطوخوذوس",
+"alias": [
+"ustukhudus",
+"stoechas",
+"lavandula stoechas"
+],
+"lettre": "Alif",
+"nature": "Chaude au 1er degré, sèche au 2e.",
+"resume": "Plante piquante et un peu amère, faite d'une substance terreuse froide et d'une substance subtile ardente. Elle dissout, ouvre, déterge et fortifie le corps et les viscères.",
+"usages": [
+[
+"articulations",
+"Sa décoction calme les douleurs des nerfs et des côtes ; le meilleur remède des maladies froides des nerfs."
+],
+[
+"tete",
+"Contre la mélancolie et l'épilepsie."
+],
+[
+"bas",
+"Fortifie les voies urinaires ; évacue phlegme et humeur noire."
+]
+],
+"prec": "Indispose les tempéraments bilieux et donne soif.",
+"key": "0.19"
+},
+{
+"id": "gomme-ammoniaque",
+"fr": "Gomme ammoniaque",
+"ar": "أشق",
+"alias": [
+"ushshaq",
+"ammoniacum"
+],
+"lettre": "Alif",
+"nature": "Chaude à la fin du 2e degré, sèche au 1er.",
+"resume": "Gomme très résolutive et desséchante, qui ouvre fortement les vaisseaux. Les relieurs s'en servent pour coller l'or.",
+"usages": [
+[
+"plaies",
+"Au vinaigre et natron sur les écrouelles et les duretés ; nettoie les plaies mauvaises."
+],
+[
+"articulations",
+"Contre la sciatique et les douleurs des articulations ; assouplit les articulations ankylosées."
+],
+[
+"yeux",
+"Adoucit les paupières rugueuses, éclaircit la taie."
+],
+[
+"poitrine",
+"Contre l'asthme et la respiration difficile, léchée avec du miel."
+],
+[
+"digestion",
+"Utile pour la rate et le foie durcis, et l'hydropisie."
+],
+[
+"bas",
+"Fait fortement uriner, tue le ténia, fait venir les règles."
+],
+[
+"poisons",
+"Sa fumée chasse les bêtes venimeuses."
+]
+],
+"prec": "Fait uriner le sang et expulse le fœtus : à proscrire pendant la grossesse.",
+"key": "0.20"
+},
+{
+"id": "ase-fetide",
+"fr": "Ase fétide (plante)",
+"ar": "أنجدان",
+"alias": [
+"anjudan",
+"laser",
+"ferula"
+],
+"lettre": "Alif",
+"nature": "Chaude et sèche au 3e degré.",
+"resume": "Plante blanche ou noire (plus forte) ; sa gomme est l'ase fétide. Mieux vaut en prendre la décoction ou le vinaigre que la plante.",
+"usages": [
+[
+"peau",
+"Avec de l'huile, efface très bien l'ecchymose sous l'œil."
+],
+[
+"plaies",
+"Contre les abcès internes et les écrouelles."
+],
+[
+"articulations",
+"Avec de l'huile d'iris, contre les douleurs des articulations."
+],
+[
+"digestion",
+"Réchauffe et fortifie l'estomac, ouvre l'appétit, resserre le ventre."
+],
+[
+"bas",
+"Cuite au vinaigre avec l'écorce de grenade, soigne les hémorroïdes."
+],
+[
+"poisons",
+"Bue, antidote de tous les poisons."
+]
+],
+"prec": "Digestion lente, donne une odeur forte aux selles et aux gaz, nuit à la vessie.",
+"key": "0.21"
+},
+{
+"id": "ushturghaz",
+"fr": "Ushturghaz (racine apparentée à l'ase fétide)",
+"ar": "اشترغار",
+"alias": [
+"ushturghaz"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec à la fin du 3e degré.",
+"resume": "Proche de l'ase fétide mais moins bonne ; on emploie surtout son vinaigre.",
+"usages": [
+[
+"digestion",
+"Son vinaigre nettoie et fortifie l'estomac, ouvre l'appétit."
+],
+[
+"fievres",
+"Particulièrement utile contre la fièvre quarte."
+]
+],
+"prec": "La plante elle-même donne la nausée et se digère lentement.",
+"key": "0.22"
+},
+{
+"id": "epine-vinette",
+"fr": "Épine-vinette",
+"ar": "أنبرباريس",
+"alias": [
+"zarishk",
+"amirbaris",
+"berberis"
+],
+"lettre": "Alif",
+"nature": "Froide et sèche à la fin du 3e degré.",
+"resume": "Baies rouges et rondes ou noires et allongées (plus fortes). Elles éteignent fortement la bile jaune.",
+"usages": [
+[
+"plaies",
+"En cataplasme sur les tumeurs chaudes."
+],
+[
+"digestion",
+"Fortifient l'estomac et le foie, coupent beaucoup la soif."
+],
+[
+"bas",
+"Resserrent le ventre, contre les pertes utérines anciennes et les saignements par le bas."
+]
+],
+"prec": "On dit que sa racine appliquée sur le ventre d'une femme enceinte la fait avorter.",
+"key": "0.23"
+},
+{
+"id": "eponge-de-mer",
+"fr": "Éponge de mer",
+"ar": "إسفنج",
+"alias": [
+"isfanj",
+"spongia"
+],
+"lettre": "Alif",
+"nature": "Chaude au 1er degré, sèche au 2e.",
+"resume": "Corps marin mou et poreux, que certains disent vivant. Elle dessèche fortement ; brûlée avec de l'huile, sa cendre arrête les saignements.",
+"usages": [
+[
+"plaies",
+"Trempée dans le vinaigre, referme les plaies ; cuite au miel, cicatrise les ulcères profonds ; assèche les tumeurs phlegmatiques."
+],
+[
+"poitrine",
+"Brûlée avec de l'huile, utile contre le crachement de sang."
+],
+[
+"bas",
+"La pierre qu'on y trouve fragmenterait les calculs de la vessie (Galien en doute)."
+]
+],
+"prec": "",
+"key": "0.24"
+},
+{
+"id": "plomb",
+"fr": "Plomb",
+"ar": "الأبار والآنك",
+"alias": [
+"abar",
+"anuk",
+"plumbum"
+],
+"lettre": "Alif",
+"nature": "Froid et humide au 2e degré.",
+"resume": "Métal très refroidissant pour les tumeurs ; on frotte deux morceaux l'un contre l'autre avec une huile pour en tirer une poudre.",
+"usages": [
+[
+"plaies",
+"Rafraîchit les tumeurs chaudes, utile aux ulcères malins ; en plaque sur les écrouelles et les ganglions."
+],
+[
+"yeux",
+"Brûlé, contre les ulcères des yeux et l'ophtalmie sèche."
+],
+[
+"poitrine",
+"Brûlé, contre les ulcères de la poitrine."
+],
+[
+"bas",
+"Contre les hémorroïdes ; une plaque sur les reins calmerait les rêves répétés et le désir."
+]
+],
+"prec": "Le plomb est toxique : usage historique uniquement.",
+"key": "0.25"
+},
+{
+"id": "soude",
+"fr": "Soude (plante, ushnan)",
+"ar": "أشنان",
+"alias": [
+"ushnan",
+"salicorne",
+"kali"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Plantes salées (la blanche est la plus fine) qui détergent, nettoient et ouvrent ; on s'en servait comme savon.",
+"usages": [
+[
+"bas",
+"À petite dose, soulage la difficulté d'uriner ; fait venir les règles ; évacue l'eau de l'hydropisie."
+],
+[
+"poisons",
+"La fumée de la variété verte fait fuir les bêtes venimeuses."
+]
+],
+"prec": "À forte dose, c'est un poison mortel et un abortif.",
+"key": "0.26"
+},
+{
+"id": "doigts-jaunes",
+"fr": "Doigts jaunes (asabi' sufr)",
+"ar": "أصابع صفر",
+"alias": [
+"asabi sufr"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec vers le 2e degré.",
+"resume": "Racine en forme de main, tachée de jaune et de blanc, un peu sucrée. Elle dissout fortement les humeurs épaisses.",
+"usages": [
+[
+"articulations",
+"Utile aux organes nerveux et à leurs maladies."
+],
+[
+"tete",
+"Utile surtout contre la folie."
+]
+],
+"prec": "",
+"key": "0.27"
+},
+{
+"id": "huile-d-elemi",
+"fr": "Huile d'élémi (onomeli)",
+"ar": "أونومالي",
+"alias": [
+"ununumali"
+],
+"lettre": "Alif",
+"nature": "Chaude et humide, plus chaude qu'humide.",
+"resume": "Huile épaisse comme le miel qui coule du tronc d'un arbre de Palmyre ; la meilleure est claire, épaisse et ancienne.",
+"usages": [
+[
+"plaies",
+"Contre la gale ulcérée, en onction."
+],
+[
+"articulations",
+"Contre les douleurs articulaires."
+],
+[
+"yeux",
+"En collyre contre la vue voilée."
+],
+[
+"bas",
+"Purge la bile et les humeurs crues."
+]
+],
+"prec": "Alourdit et engourdit : ne pas dormir après une purge.",
+"key": "0.28"
+},
+{
+"id": "bois-d-aghalluji",
+"fr": "Bois d'aghalluji",
+"ar": "أغالوجي",
+"alias": [
+"aghaluji",
+"agallochum"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Bois parfumé d'Inde ou d'Arabie, à l'écorce tachetée, un peu astringent et amer.",
+"usages": [
+[
+"tete",
+"Sa décoction en bain de bouche parfume l'haleine."
+],
+[
+"poitrine",
+"Contre la douleur de côté."
+],
+[
+"bas",
+"Bu avec de l'eau, contre les ulcères intestinaux et les coliques chaudes."
+]
+],
+"prec": "",
+"key": "0.29"
+},
+{
+"id": "acacia-du-desert",
+"fr": "Acacia du désert (umm ghaylan)",
+"ar": "أم غنلان",
+"alias": [
+"umm ghaylan",
+"acacia"
+],
+"lettre": "Alif",
+"nature": "Sec.",
+"resume": "Arbre épineux bien connu du désert. Il est astringent et arrête le sang et les écoulements.",
+"usages": [
+[
+"poitrine",
+"Arrête le crachement de sang."
+],
+[
+"bas",
+"Arrête les pertes de l'utérus."
+]
+],
+"prec": "",
+"key": "0.30"
+},
+{
+"id": "ecume-de-mer",
+"fr": "Écume de mer (adharaqi)",
+"ar": "أذاراقي",
+"alias": [
+"adharaqi"
+],
+"lettre": "Alif",
+"nature": "Très chaud.",
+"resume": "Sorte d'écume marine durcie sur les roseaux. Trop âcre pour être bue, elle ne s'emploie qu'en application.",
+"usages": [
+[
+"peau",
+"Contre les taches du visage."
+],
+[
+"plaies",
+"Contre les boutons mous."
+],
+[
+"articulations",
+"En cataplasme sur la sciatique."
+]
+],
+"prec": "Ne se boit pas.",
+"key": "0.31"
+},
+{
+"id": "margousier",
+"fr": "Margousier (lilas des Indes)",
+"ar": "أزاذدرخت",
+"alias": [
+"azadirakht",
+"neem",
+"melia azedarach"
+],
+"lettre": "Alif",
+"nature": "La fleur : chaude au 3e degré, sèche au 1er.",
+"resume": "Grand arbre aux fruits semblables au jujube. La fleur débouche les obstructions.",
+"usages": [
+[
+"peau",
+"L'eau des feuilles tue les poux et allonge les cheveux."
+],
+[
+"tete",
+"La fleur débouche les obstructions du cerveau."
+],
+[
+"fievres",
+"Sa décoction d'écorce aiderait dans les fièvres phlegmatiques."
+],
+[
+"poisons",
+"Le suc des jeunes pousses au miel s'oppose aux poisons."
+]
+],
+"prec": "Le fruit est très nocif pour la poitrine et l'estomac et peut tuer.",
+"key": "0.32"
+},
+{
+"id": "iris",
+"fr": "Iris (racine d'iris)",
+"ar": "إيرسا",
+"alias": [
+"irsa",
+"iris florentina"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec à la fin du 2e degré.",
+"resume": "Racine noueuse de l'iris « arc-en-ciel », aux fleurs de plusieurs couleurs. Elle réchauffe, subtilise, mûrit, ouvre et déterge ; elle aide à évacuer le phlegme épais.",
+"usages": [
+[
+"peau",
+"Nettoie les taches et les éphélides."
+],
+[
+"plaies",
+"Ramollit duretés et écrouelles, nettoie les ulcères sales, aide la chair à repousser sur les os."
+],
+[
+"articulations",
+"Son huile dissipe la fatigue ; contre les spasmes ; en lavement pour la sciatique."
+],
+[
+"tete",
+"Fait dormir, soulage la céphalée ancienne ; en bain de bouche pour les dents ; contre le bourdonnement d'oreille."
+],
+[
+"poitrine",
+"Contre la toux grasse, la pleurésie, la respiration difficile ; aide à expectorer."
+],
+[
+"digestion",
+"Bue au vinaigre, pour le foie et la rate froids ; contre l'hydropisie."
+],
+[
+"bas",
+"Fait venir les règles, calme les coliques ; bain de siège pour l'utérus durci."
+],
+[
+"fievres",
+"Son huile dissipe les frissons."
+],
+[
+"poisons",
+"Bue au vinaigre, utile contre les poisons."
+]
+],
+"prec": "Un ovule à l'iris fait avorter.",
+"key": "0.33"
+},
+{
+"id": "ortie",
+"fr": "Ortie",
+"ar": "أنجرة",
+"alias": [
+"anjura",
+"urtica"
+],
+"lettre": "Alif",
+"nature": "Chaude au début du 3e degré, sèche au 2e ; graines moins sèches.",
+"resume": "Plante qui pique tout ce qu'elle touche. Elle attire, irrite, dissout fortement et déterge.",
+"usages": [
+[
+"plaies",
+"Au vinaigre, fait percer les abcès ; sa cendre au sel sur les morsures de chien et les ulcères malins."
+],
+[
+"articulations",
+"Au sel, en cataplasme sur les nerfs tordus."
+],
+[
+"tete",
+"Les feuilles pilées arrêtent le saignement de nez."
+],
+[
+"poitrine",
+"Avec l'eau d'orge, nettoie la poitrine des humeurs épaisses ; les graines contre l'asthme."
+],
+[
+"bas",
+"Stimule le désir (surtout les graines) ; fait venir les règles ; relâche doucement le ventre."
+]
+],
+"prec": "Après en avoir bu, prendre de l'huile de rose pour ne pas brûler la gorge.",
+"key": "0.34"
+},
+{
+"id": "opium",
+"fr": "Opium",
+"ar": "أفيون",
+"alias": [
+"afyun",
+"suc de pavot"
+],
+"lettre": "Alif",
+"nature": "Froid et sec au 4e degré.",
+"resume": "Suc du pavot noir, puissant stupéfiant qui calme toute douleur, en boisson comme en application.",
+"usages": [
+[
+"articulations",
+"Historiquement appliqué sur la goutte avec du jaune d'œuf."
+],
+[
+"tete",
+"Fait dormir ; dans l'oreille douloureuse avec l'huile de rose."
+],
+[
+"yeux",
+"Utilisé contre la douleur de l'ophtalmie, mais beaucoup d'anciens l'évitaient car il nuit à la vue."
+],
+[
+"poitrine",
+"Calme la toux rebelle."
+],
+[
+"bas",
+"Arrête la diarrhée."
+]
+],
+"prec": "Poison mortel par son action glaçante ; il émousse l'intelligence et bloque la digestion. Usage historique uniquement : aujourd'hui stupéfiant réglementé.",
+"key": "0.35"
+},
+{
+"id": "cedrat",
+"fr": "Cédrat",
+"ar": "الأترج",
+"alias": [
+"utrujj",
+"citrus medica"
+],
+"lettre": "Alif",
+"nature": "Écorce : chaude au 1er degré, sèche au 2e ; pulpe : plutôt froide et humide ; partie acide : froide et sèche au 3e.",
+"resume": "Agrume dont l'écorce sert d'huile et de parfum ; mise dans les vêtements, elle éloigne les mites, et son odeur assainit l'air en temps d'épidémie.",
+"usages": [
+[
+"peau",
+"Son jus éclaircit le teint et efface les taches ; l'écorce parfume l'haleine."
+],
+[
+"articulations",
+"L'huile d'écorce aide le relâchement des nerfs et la paralysie."
+],
+[
+"tete",
+"Contre la paralysie faciale."
+],
+[
+"yeux",
+"Le jus en collyre contre le jaunissement de l'œil."
+],
+[
+"poitrine",
+"Le jus calme les palpitations chaudes ; confit, bon pour la gorge et les poumons."
+],
+[
+"digestion",
+"L'écorce dans les plats aide la digestion ; le jus soigne la jaunisse, calme les vomissements bilieux et ouvre l'appétit."
+],
+[
+"bas",
+"Le jus resserre le ventre ; les graines aident les hémorroïdes."
+],
+[
+"poisons",
+"Les graines bues s'opposent à tous les poisons, surtout au scorpion ; l'écorce contre les morsures de vipère."
+]
+],
+"prec": "La pulpe se digère mal et peut donner des coliques ; le jus acide est mauvais pour les nerfs.",
+"key": "0.36"
+},
+{
+"id": "scinque",
+"fr": "Scinque (lézard du Nil)",
+"ar": "إسقنقور",
+"alias": [
+"isqanqur",
+"scincus"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Animal aquatique pêché dans le Nil, qu'on disait parent du crocodile ; le meilleur se pêche au printemps.",
+"usages": [
+[
+"articulations",
+"Utile dans les maladies froides des nerfs."
+],
+[
+"bas",
+"Sa chair, et même son sel, stimule fortement le désir."
+]
+],
+"prec": "",
+"key": "0.37"
+},
+{
+"id": "prune",
+"fr": "Prune",
+"ar": "الإجاص",
+"alias": [
+"ijjas",
+"prunus domestica"
+],
+"lettre": "Alif",
+"nature": "Froide au début du 2e degré, humide à la fin du 2e.",
+"resume": "Fruit connu ; les grosses prunes charnues sont les meilleures, celle d'Arménie la plus douce et la plus laxative. Peu nourrissante, à manger avant le repas.",
+"usages": [
+[
+"plaies",
+"Sa gomme referme les ulcères ; au vinaigre, contre les dartres, surtout chez l'enfant."
+],
+[
+"tete",
+"Les feuilles en bain de bouche protègent amygdales et luette."
+],
+[
+"yeux",
+"La gomme en collyre fortifie la vue."
+],
+[
+"digestion",
+"L'aigrelette calme la bile ; la douce relâche et refroidit l'estomac."
+],
+[
+"bas",
+"Relâche le ventre, surtout fraîche et douce ; la gomme fragmente les calculs de la vessie."
+]
+],
+"prec": "Ne convient guère à l'estomac.",
+"key": "0.38"
+},
+{
+"id": "ceruse",
+"fr": "Céruse (blanc de plomb)",
+"ar": "إسفيداج",
+"alias": [
+"isfidaj",
+"céruse",
+"minium"
+],
+"lettre": "Alif",
+"nature": "Froide et sèche au 2e degré.",
+"resume": "Cendre de plomb préparée au vinaigre ou aux sels ; très brûlée, elle devient le minium (isranj).",
+"usages": [
+[
+"plaies",
+"Entre dans les onguents qui remplissent les ulcères et font repousser la chair."
+],
+[
+"yeux",
+"Contre les boutons des yeux."
+],
+[
+"bas",
+"Très utile contre les fissures anales."
+]
+],
+"prec": "C'est un poison (plomb) : usage externe historique uniquement.",
+"key": "0.39"
+},
+{
+"id": "ebene",
+"fr": "Ébène",
+"ar": "آبنوس",
+"alias": [
+"abanus",
+"diospyros ebenum"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec au 2e degré (certains disent qu'il éteint la chaleur du sang).",
+"resume": "Bois noir, lisse comme la corne, venu d'Afrique de l'Est ; brûlé, il dégage une odeur agréable. Il subtilise et déterge.",
+"usages": [
+[
+"yeux",
+"Râpé en collyre, éclaircit le voile et la taie de l'œil ; ses copeaux brûlés et lavés contre les ulcères anciens, l'ophtalmie sèche et les écoulements chroniques."
+],
+[
+"bas",
+"Fragmenterait les calculs des reins et dissiperait les ballonnements."
+]
+],
+"prec": "",
+"key": "0.40"
+},
+{
+"id": "oreille-de-souris",
+"fr": "Oreille-de-souris (myosotis)",
+"ar": "آذان الفار",
+"alias": [
+"adhan al-far",
+"myosotis"
+],
+"lettre": "Alif",
+"nature": "Variable selon les deux plantes qui portent ce nom.",
+"resume": "Deux petites herbes portent ce nom ; celle de Dioscoride, rampante à fleurs bleu lapis, est desséchante.",
+"usages": [
+[
+"plaies",
+"Fait sortir épines et échardes, referme les plaies et nettoie les ulcères."
+]
+],
+"prec": "",
+"key": "0.41"
+},
+{
+"id": "lievre",
+"fr": "Lièvre",
+"ar": "أرنب بري",
+"alias": [
+"arnab barri",
+"lepus"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Diverses parties du lièvre sauvage étaient employées ; sa présure est la plus fine de toutes.",
+"usages": [
+[
+"peau",
+"Son sang contre les taches ; sa tête brûlée contre la pelade ; son ventre grillé et pilé, avec huile de rose, ferait repousser les cheveux."
+],
+[
+"articulations",
+"Sa cervelle grillée contre le tremblement après une maladie."
+],
+[
+"tete",
+"Sa cervelle frottée sur les gencives faciliterait la poussée des dents de l'enfant ; sa présure au vinaigre contre l'épilepsie."
+],
+[
+"bas",
+"Son sang grillé contre la diarrhée chronique et l'irritation intestinale."
+],
+[
+"poisons",
+"Sa présure au vinaigre est un contrepoison."
+]
+],
+"prec": "Prise trois jours après les règles, sa présure empêcherait la grossesse.",
+"key": "0.42"
+},
+{
+"id": "orcanette",
+"fr": "Orcanette",
+"ar": "أبو حلسا",
+"alias": [
+"abu halsa",
+"anchusa",
+"alkanna"
+],
+"lettre": "Alif",
+"nature": "Variable selon les espèces (Galien).",
+"resume": "Plante velue et épineuse à racine rouge qui teint les mains ; quatre sortes. Elle subtilise et resserre.",
+"usages": [
+[
+"peau",
+"Au vinaigre, guérit le vitiligo et la desquamation de la peau."
+],
+[
+"plaies",
+"Avec de la farine, prévient l'érysipèle ; avec de la graisse, résout les écrouelles."
+],
+[
+"digestion",
+"Tonifie l'estomac ; sa décoction contre la jaunisse et la rate douloureuse."
+],
+[
+"bas",
+"Contre les douleurs et calculs des reins ; tue les vers ; les feuilles grillées resserrent le ventre."
+],
+[
+"fievres",
+"Sa décoction aide dans les fièvres anciennes."
+],
+[
+"poisons",
+"Contre la morsure de vipère."
+]
+],
+"prec": "Placée par la femme, la racine fait avorter.",
+"key": "0.43"
+},
+{
+"id": "diamant",
+"fr": "Diamant",
+"ar": "الماس",
+"alias": [
+"almas",
+"diamant"
+],
+"lettre": "Alif",
+"nature": "Discuté : froid et sec selon certains, chaud et sec selon d'autres.",
+"resume": "Pierre très détersive, que Dioscoride dit brûlante et corrosive. Avicenne réfute plusieurs légendes à son sujet (dents brisées, calculs dissous) qu'il juge exagérées.",
+"usages": [
+[
+"bas",
+"Certains prétendaient qu'il dissout les calculs de la vessie, ce dont Avicenne doute fortement."
+]
+],
+"prec": "C'est un poison mortel s'il est avalé.",
+"key": "0.44"
+},
+{
+"id": "armak",
+"fr": "Armak (bois parfumé du Yémen)",
+"ar": "أرماك",
+"alias": [
+"armak"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Bois aromatique du Yémen, couleur de cannelle ; il dessèche sans brûler et empêche la putréfaction des tissus.",
+"usages": [
+[
+"peau",
+"Parfume l'haleine."
+],
+[
+"plaies",
+"Calme les tumeurs chaudes ; arrête l'extension des ulcères."
+],
+[
+"tete",
+"Fortifie le cerveau, raffermit les gencives, convient aux maladies de la bouche."
+],
+[
+"yeux",
+"Mangé, utile contre l'ophtalmie."
+],
+[
+"bas",
+"Resserre le ventre."
+]
+],
+"prec": "",
+"key": "0.45"
+},
+{
+"id": "lebbakh",
+"fr": "Lebbakh (arbre d'Égypte)",
+"ar": "اللبخ",
+"alias": [
+"labakh",
+"persea",
+"mimusops"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Grand arbre d'Égypte au fruit comestible ; on disait qu'il était toxique en Perse et devint inoffensif une fois transplanté en Égypte.",
+"usages": [
+[
+"plaies",
+"Ses feuilles saupoudrées arrêtent les saignements."
+]
+],
+"prec": "",
+"key": "0.46"
+},
+{
+"id": "remedes-tires-du-corps-humain",
+"fr": "Remèdes tirés du corps humain",
+"ar": "إنسان",
+"alias": [
+"insan",
+"lait de femme",
+"urine"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Avicenne rapporte, souvent avec « on dit », des usages anciens du lait, de l'urine, des cheveux ou de la salive humains. Il s'agit de pratiques populaires de son temps.",
+"usages": [
+[
+"poitrine",
+"Le lait de femme était jugé très utile dans la phtisie."
+],
+[
+"digestion",
+"Le lait de femme calmerait les brûlures d'estomac."
+],
+[
+"bas",
+"Le lait de femme en lotion pour les ulcères de l'utérus."
+],
+[
+"poisons",
+"Le lait de femme serait l'antidote du lièvre de mer (poison)."
+]
+],
+"prec": "Pratiques historiques sans fondement établi, avec un risque d'infection : à ne jamais reproduire.",
+"key": "0.47"
+},
+{
+"id": "soie",
+"fr": "Soie",
+"ar": "إبريسم",
+"alias": [
+"ibrisam",
+"soie grège"
+],
+"lettre": "Alif",
+"nature": "Chaude et sèche au 1er degré.",
+"resume": "La soie grège est rangée parmi les remèdes qui « réjouissent le cœur ». Elle subtilise et assèche sans irriter.",
+"usages": [
+[
+"poitrine",
+"Réjouit et fortifie le cœur."
+],
+[
+"digestion",
+"Aide à fortifier l'esprit vital et l'estomac."
+],
+[
+"yeux",
+"En collyre, arrête le larmoiement et assèche les ulcères de l'œil."
+]
+],
+"prec": "",
+"key": "0.48"
+},
+{
+"id": "remede-indien-proche-de-la-pivoine",
+"fr": "Remède indien proche de la pivoine",
+"ar": "(remède indien)",
+"alias": [
+"dawa hindi"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Remède indien qui agit comme la pivoine.",
+"usages": [
+[
+"tete",
+"En onction sur le trajet des vapeurs vers la tête, préviendrait l'épilepsie."
+]
+],
+"prec": "",
+"key": "0.49"
+},
+{
+"id": "epinard",
+"fr": "Épinard",
+"ar": "إسفاناخ",
+"alias": [
+"isfanakh",
+"spinacia"
+],
+"lettre": "Alif",
+"nature": "Froid et humide à la fin du 1er degré.",
+"resume": "Légume connu, émollient et plus nourrissant que l'arroche ; il déterge et calme la bile.",
+"usages": [
+[
+"poitrine",
+"Bon pour la poitrine et le poumon échauffés, mangé ou en cataplasme."
+],
+[
+"articulations",
+"Contre les douleurs du dos d'origine sanguine."
+],
+[
+"bas",
+"Relâche le ventre."
+]
+],
+"prec": "",
+"key": "0.50"
+},
+{
+"id": "albaal",
+"fr": "Albaal (plante marine)",
+"ar": "ألبعل",
+"alias": [
+"alba'l"
+],
+"lettre": "Alif",
+"nature": "Chaud.",
+"resume": "Plante du bord de mer qui pousse au printemps, aux graines semblables à celles de la carotte.",
+"usages": [
+[
+"bas",
+"Fait uriner."
+]
+],
+"prec": "",
+"key": "0.51"
+},
+{
+"id": "pature-des-chameaux",
+"fr": "Pâture des chameaux (alsafani)",
+"ar": "ألسفاني",
+"alias": [
+"alsafani"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Plante qu'on pense être la « pâture des chameaux ».",
+"usages": [
+[
+"bas",
+"Nettoie très bien les reins."
+],
+[
+"poisons",
+"Très utile contre la morsure de chien enragé."
+]
+],
+"prec": "",
+"key": "0.52"
+},
+{
+"id": "alysson",
+"fr": "Alysson",
+"ar": "آلوسن",
+"alias": [
+"alusun",
+"alyssum"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec au 1er degré.",
+"resume": "Herbe proche du lupin ; elle dessèche modérément et déterge. Son nom grec signifie « contre la rage ».",
+"usages": [
+[
+"peau",
+"Contre les taches du visage."
+],
+[
+"poisons",
+"Selon Galien, utile spécifiquement contre la morsure de chien enragé."
+]
+],
+"prec": "",
+"key": "0.53"
+},
+{
+"id": "herbe-a-l-aine",
+"fr": "Herbe à l'aine (atratiqus)",
+"ar": "أطراطيقوس",
+"alias": [
+"atratiqus"
+],
+"lettre": "Alif",
+"nature": "Légèrement froide, non astringente.",
+"resume": "Remède connu sous le nom d'« herbe de l'aine ».",
+"usages": [
+[
+"plaies",
+"En cataplasme ou en amulette contre les gonflements de l'aine."
+]
+],
+"prec": "",
+"key": "0.54"
+},
+{
+"id": "arduqiyani",
+"fr": "Arduqiyani",
+"ar": "أردقياني",
+"alias": [
+"arduqiyani"
+],
+"lettre": "Alif",
+"nature": "Plus fort que la morelle et le coqueret (selon un moine médecin).",
+"resume": "Arbuste proche du câprier, d'odeur très forte, aux fruits en gousses.",
+"usages": [
+[
+"plaies",
+"En onction sur les tumeurs chaudes, d'effet remarquable selon la source."
+],
+[
+"poisons",
+"En onction sur la piqûre de guêpe, la guérit aussitôt."
+]
+],
+"prec": "",
+"key": "0.55"
+},
+{
+"id": "aqfarasqun",
+"fr": "Aqfarasqun (remède persan)",
+"ar": "أقفراسقون",
+"alias": [
+"aqfarasqun"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Remède persan.",
+"usages": [
+[
+"tete",
+"Bon pour la mémoire, l'esprit et le souvenir."
+]
+],
+"prec": "",
+"key": "0.56"
+},
+{
+"id": "abutilon",
+"fr": "Abutilon",
+"ar": "أوبوطيلون",
+"alias": [
+"abutilun",
+"abutilon"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Plante qui ressemble à la courge.",
+"usages": [
+[
+"plaies",
+"Serait le meilleur remède des plaies fraîches, qu'il referme dès qu'on l'applique."
+]
+],
+"prec": "",
+"key": "0.57"
+},
+{
+"id": "pierre-d-assos",
+"fr": "Pierre d'Assos (fleur de sel)",
+"ar": "أسيوس",
+"alias": [
+"asyus",
+"lapis assius"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Pierre sur laquelle se forme un sel, sans doute à partir de la rosée marine. Elle ouvre, recolle et ronge doucement la chair putride sans brûler.",
+"usages": [
+[
+"plaies",
+"Contre les ulcères rebelles, profonds et étendus."
+],
+[
+"articulations",
+"Avec farine d'orge sur la goutte ; bain des membres dans sa décoction."
+],
+[
+"poitrine",
+"Léchée au miel, pour les ulcères du poumon."
+],
+[
+"digestion",
+"Avec chaux et vinaigre en onction sur la rate."
+]
+],
+"prec": "",
+"key": "0.58"
+},
+{
+"id": "atiyut",
+"fr": "Atiyut",
+"ar": "أطيوط",
+"alias": [
+"atiyut"
+],
+"lettre": "Alif",
+"nature": "Chaud au 2e degré, humide au 1er.",
+"resume": "Remède détersif.",
+"usages": [
+[
+"peau",
+"Éclaircit fortement le vitiligo."
+]
+],
+"prec": "",
+"key": "0.59"
+},
+{
+"id": "lievre-de-mer",
+"fr": "Lièvre de mer",
+"ar": "أرنب بحري",
+"alias": [
+"arnab bahri",
+"aplysia"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Mollusque marin cité surtout pour sa toxicité.",
+"usages": [
+[
+"peau",
+"Son sang contre taches et vitiligo ; brûlé, ferait repousser les cheveux dans la pelade."
+],
+[
+"yeux",
+"En cataplasme ou collyre, éclaircirait la vue."
+]
+],
+"prec": "Classé parmi les poisons : il tue en ulcérant le poumon.",
+"key": "0.60"
+},
+{
+"id": "aqsun",
+"fr": "Aqsun",
+"ar": "أقسون",
+"alias": [
+"aqsun"
+],
+"lettre": "Alif",
+"nature": "Chaud et subtil.",
+"resume": "Remède de Kerman et de Perse, sans autre détail.",
+"usages": [],
+"prec": "",
+"key": "0.61"
+},
+{
+"id": "mouron",
+"fr": "Mouron (anagallis)",
+"ar": "أناغلس",
+"alias": [
+"anaghallis",
+"anagallis"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Deux sortes : à fleurs jaunes et à fleurs bleues.",
+"usages": [
+[
+"plaies",
+"Bons pour les plaies : empêchent leur gonflement et l'extension des ulcères, attirent les échardes."
+],
+[
+"tete",
+"En gargarisme ou prisé, fait descendre le phlegme de la tête et calme la dent douloureuse du même côté."
+],
+[
+"bas",
+"Bu avec du vin, contre la douleur des reins."
+],
+[
+"poisons",
+"Bu avec du vin, contre la morsure de vipère."
+]
+],
+"prec": "",
+"key": "0.62"
+},
+{
+"id": "abraq",
+"fr": "Abraq (remède persan)",
+"ar": "أبرق",
+"alias": [
+"abraq"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Remède persan.",
+"usages": [
+[
+"tete",
+"Bon pour l'intelligence et la mémoire."
+]
+],
+"prec": "",
+"key": "0.63"
+},
+{
+"id": "nenuphar-indien",
+"fr": "Nénuphar indien (awsabid)",
+"ar": "أوسبيد",
+"alias": [
+"awsabid",
+"nymphaea"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec (Ibn Masarjawayh).",
+"resume": "Sorte de nénuphar indien.",
+"usages": [],
+"prec": "",
+"key": "0.64"
+},
+{
+"id": "artadbarbad",
+"fr": "Artadbarbad",
+"ar": "أرتدبربد",
+"alias": [
+"artadbarbad"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Remède semblable à un oignon fendu.",
+"usages": [
+[
+"bas",
+"Utile contre les hémorroïdes."
+]
+],
+"prec": "",
+"key": "0.65"
+},
+{
+"id": "afyus",
+"fr": "Afyus",
+"ar": "أفيوس",
+"alias": [
+"afyus"
+],
+"lettre": "Alif",
+"nature": "Froid au 2e degré, desséchant au 1er ; le fruit est chaud et astringent (Galien).",
+"resume": "Plante dont on dit qu'elle raffermit l'œil.",
+"usages": [
+[
+"digestion",
+"Son fruit est utile contre la jaunisse."
+]
+],
+"prec": "",
+"key": "0.66"
+},
+{
+"id": "andrusarun",
+"fr": "Andrusarun (« herbe-hache »)",
+"ar": "أندروصارون",
+"alias": [
+"andrusarun"
+],
+"lettre": "Alif",
+"nature": "Chaud, amer et âpre.",
+"resume": "Remède appelé « hache » à cause de ses deux tranchants.",
+"usages": [
+[
+"digestion",
+"Débouche les obstructions des viscères."
+],
+[
+"articulations",
+"Utile contre les douleurs articulaires."
+]
+],
+"prec": "",
+"key": "0.67"
+},
+{
+"id": "doigts-d-hermes",
+"fr": "Doigts d'Hermès",
+"ar": "أصابع هرمس",
+"alias": [
+"asabi harmas",
+"hermodactyle"
+],
+"lettre": "Alif",
+"nature": "Même force que le colchique.",
+"resume": "Fleur du colchique (surinjan) ; voir colchique.",
+"usages": [],
+"prec": "Le colchique est très toxique.",
+"key": "0.68"
+},
+{
+"id": "atmat",
+"fr": "Atmat (remède indien)",
+"ar": "أطماط",
+"alias": [
+"atmat"
+],
+"lettre": "Alif",
+"nature": "Chaud et humide.",
+"resume": "Remède indien comparable au buzidan ; Avicenne invite à ne pas le confondre avec l'atiyut.",
+"usages": [
+[
+"bas",
+"Augmente le désir."
+]
+],
+"prec": "",
+"key": "0.69"
+},
+{
+"id": "saule",
+"fr": "Saule (itabas)",
+"ar": "إيطاباس",
+"alias": [
+"itabas",
+"gharab"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Arbre traité à la lettre ghayn (« gharab »).",
+"usages": [],
+"prec": "",
+"key": "0.70"
+},
+{
+"id": "riz",
+"fr": "Riz",
+"ar": "أرز",
+"alias": [
+"aruzz",
+"oryza"
+],
+"lettre": "Alif",
+"nature": "Chaud et sec, plus sec que chaud (certains le disent plus chaud que le blé).",
+"resume": "Grain connu, bon aliment plutôt desséchant ; cuit au lait et à l'huile d'amande, il nourrit mieux et perd son effet constipant.",
+"usages": [
+[
+"bas",
+"Cuit à l'eau, il resserre le ventre ; cuit au lait, il augmenterait le sperme."
+]
+],
+"prec": "",
+"key": "0.71"
+},
+{
+"id": "pates",
+"fr": "Pâtes (itriya, rishta)",
+"ar": "أطرية",
+"alias": [
+"itriya",
+"rishta",
+"nouilles"
+],
+"lettre": "Alif",
+"nature": "Chaudes, très humides.",
+"resume": "Lanières de pâte non levée cuites dans l'eau, avec ou sans viande.",
+"usages": [
+[
+"poitrine",
+"Bonnes pour le poumon, la toux et le crachement de sang, surtout cuites avec du pourpier."
+],
+[
+"bas",
+"Relâchent le ventre."
+]
+],
+"prec": "Lourdes et lentes à digérer, parce que la pâte n'est pas levée.",
+"key": "0.72"
+},
+{
+"id": "andar",
+"fr": "Andar (remède de Kerman)",
+"ar": "أندر",
+"alias": [
+"andar"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Remède de Kerman réputé pour aiguiser la mémoire et l'esprit.",
+"usages": [
+[
+"tete",
+"Aiguise la mémoire et l'intelligence."
+]
+],
+"prec": "",
+"key": "0.73"
+},
+{
+"id": "achillee",
+"fr": "Achillée",
+"ar": "أخيلوس",
+"alias": [
+"akhilus",
+"achillea"
+],
+"lettre": "Alif",
+"nature": "Plus astringente que le sideritis (Galien).",
+"resume": "Plante astringente.",
+"usages": [
+[
+"bas",
+"Arrête les saignements, les ulcères intestinaux et les pertes de sang des femmes."
+]
+],
+"prec": "",
+"key": "0.73b"
+},
+{
+"id": "millepertuis",
+"fr": "Millepertuis",
+"ar": "أوفاريقون",
+"alias": [
+"ufariqun",
+"hypericum"
+],
+"lettre": "Alif",
+"nature": "Non précisé.",
+"resume": "Plante appelée « dadi roumi ».",
+"usages": [
+[
+"bas",
+"En application, fait uriner et venir les règles."
+],
+[
+"articulations",
+"Bu quarante jours de suite, guérirait la sciatique."
+],
+[
+"fievres",
+"Ses graines bues chasseraient la fièvre quarte."
+]
+],
+"prec": "",
+"key": "0.74"
+},
+{
+"id": "athimidyun",
+"fr": "Athimidyun",
+"ar": "أثيمديون",
+"alias": [
+"athimidyun"
+],
+"lettre": "Alif",
+"nature": "Très froid, d'une humidité aqueuse.",
+"resume": "Plante très rafraîchissante.",
+"usages": [],
+"prec": "On dit que, bue, elle rend stérile.",
+"key": "0.75"
+},
+{
+"id": "ben",
+"fr": "Ben (noix de moringa)",
+"ar": "بان",
+"alias": [
+"ban",
+"moringa"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud au 3e degré, sec au 2e.",
+"resume": "Graine plus grosse qu'un pois chiche, à l'amande huileuse. Elle nettoie, incise les humeurs épaisses et débouche les viscères.",
+"usages": [
+[
+"peau",
+"Contre les taches de rousseur, les taches et le vitiligo, ainsi que son huile."
+],
+[
+"plaies",
+"Au vinaigre contre la gale qui pèle, la teigne ; entre dans les onguents contre les tumeurs dures et les verrues."
+],
+[
+"tete",
+"Arrête le saignement de nez ; son huile contre la douleur et le bourdonnement d'oreille."
+],
+[
+"digestion",
+"Bue au vinaigre, contre la dureté du foie et de la rate."
+],
+[
+"bas",
+"Bue au miel, évacue le phlegme cru."
+]
+],
+"prec": "Mauvais pour l'estomac, donne la nausée ; son suc fait vomir violemment.",
+"key": "1.0"
+},
+{
+"id": "chardon-blanc",
+"fr": "Chardon blanc (badaward)",
+"ar": "باذاورد",
+"alias": [
+"badhaward",
+"carduus",
+"onopordon"
+],
+"lettre": "Bāʾ",
+"nature": "Racine froide et sèche ; graines chaudes et subtiles.",
+"resume": "Chardon blanc à longues épines et fleurs pourpres. Il dissout, ouvre et resserre modérément.",
+"usages": [
+[
+"plaies",
+"En cataplasme sur les tumeurs phlegmatiques."
+],
+[
+"articulations",
+"Contre les spasmes."
+],
+[
+"tete",
+"Sa décoction en bain de bouche calme la douleur dentaire."
+],
+[
+"poitrine",
+"Contre le crachement de sang, surtout la racine."
+],
+[
+"digestion",
+"Contre la faiblesse et les obstructions de l'estomac."
+],
+[
+"bas",
+"Contre la diarrhée ancienne d'origine gastrique ; fait uriner."
+],
+[
+"fievres",
+"Utile dans les fièvres phlegmatiques longues et anciennes."
+],
+[
+"poisons",
+"Mâché et posé sur la piqûre de scorpion, il attire le venin."
+]
+],
+"prec": "",
+"key": "1.2"
+},
+{
+"id": "baume",
+"fr": "Baume (de Judée)",
+"ar": "بلسان",
+"alias": [
+"balasan",
+"baume de La Mecque",
+"commiphora gileadensis"
+],
+"lettre": "Bāʾ",
+"nature": "Bois chaud et sec au 2e degré ; huile chaude au début du 3e.",
+"resume": "Petit arbre rare d'Égypte ou de Palestine dont on recueille l'huile en incisant l'écorce. Pour reconnaître l'huile pure, on la dépose sur du lait, qu'elle doit faire cailler. Elle ouvre les obstructions.",
+"usages": [
+[
+"plaies",
+"Nettoie les ulcères, surtout avec l'iris, et aide à éliminer les fragments d'os."
+],
+[
+"articulations",
+"Contre la sciatique et les spasmes."
+],
+[
+"tete",
+"Contre l'épilepsie et le vertige ; nettoie les ulcères de la tête."
+],
+[
+"poitrine",
+"Contre la douleur de côté, l'asthme, l'oppression et la toux froide."
+],
+[
+"digestion",
+"Aide la digestion, nettoie l'estomac, fortifie le foie."
+],
+[
+"bas",
+"Fait uriner, calme les coliques, assèche et réchauffe l'utérus en fumigation, aide la difficulté d'uriner."
+],
+[
+"fievres",
+"Son huile dissipe les frissons."
+],
+[
+"poisons",
+"S'oppose aux poisons, à la morsure de vipère et à la ciguë."
+]
+],
+"prec": "Fait expulser le fœtus et le placenta : à proscrire pendant la grossesse.",
+"key": "1.3"
+},
+{
+"id": "violette",
+"fr": "Violette",
+"ar": "بنفسج",
+"alias": [
+"banafsaj",
+"viola"
+],
+"lettre": "Bāʾ",
+"nature": "Froide et humide au 1er degré (certains la disent chaude) ; feuille sûrement froide.",
+"resume": "Fleur connue ; sa racine agit de même.",
+"usages": [
+[
+"plaies",
+"Avec farine d'orge, calme les tumeurs chaudes ; son huile contre la gale."
+],
+[
+"tete",
+"Respirée ou en onction, calme la céphalée d'origine sanguine."
+],
+[
+"yeux",
+"Contre l'ophtalmie chaude."
+],
+[
+"poitrine",
+"Contre la toux chaude, adoucit la poitrine, surtout confite au sucre ; son sirop contre la pleurésie, mieux que le julep."
+],
+[
+"bas",
+"Son sirop contre la douleur des reins, fait uriner et relâche doucement ; aide la descente de l'anus."
+]
+],
+"prec": "",
+"key": "1.4"
+},
+{
+"id": "behen",
+"fr": "Behen (bahman)",
+"ar": "بهمن",
+"alias": [
+"bahman",
+"centaurea behen"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud et sec au 2e degré.",
+"resume": "Morceaux de racines séchées et ridées, blanches ou rouges.",
+"usages": [
+[
+"peau",
+"Fait prendre du poids."
+],
+[
+"poitrine",
+"Fortifie beaucoup le cœur, contre les palpitations."
+],
+[
+"bas",
+"Augmente nettement le sperme."
+]
+],
+"prec": "",
+"key": "1.5"
+},
+{
+"id": "armoise",
+"fr": "Armoise (birinjasif)",
+"ar": "برنجاسف",
+"alias": [
+"birinjasif",
+"qaysum",
+"artemisia"
+],
+"lettre": "Bāʾ",
+"nature": "Froide et humide au 1er degré (selon le texte).",
+"resume": "Plante proche de l'absinthe, verte et un peu collante. Elle subtilise et ouvre beaucoup ; en cataplasme, elle empêche les humeurs de se porter sur un organe.",
+"usages": [
+[
+"tete",
+"En cataplasme ou en lotion contre la céphalée froide ; contre le nez bouché et le rhume."
+],
+[
+"bas",
+"Fragmente les calculs des reins ; en bain de siège, fait venir les règles et soigne l'utérus."
+]
+],
+"prec": "Fait expulser le placenta et le fœtus : à proscrire pendant la grossesse.",
+"key": "1.6"
+},
+{
+"id": "anacarde-d-orient",
+"fr": "Anacarde d'Orient (noix à marquer)",
+"ar": "بلاذر",
+"alias": [
+"baladhur",
+"semecarpus"
+],
+"lettre": "Bāʾ",
+"nature": "Non précisé (brûlant).",
+"resume": "Fruit en forme de noyau de datte ; l'amande est inoffensive, mais l'écorce contient un miel âcre qui brûle et ulcère.",
+"usages": [
+[
+"peau",
+"Enlève verrues, tatouages et vitiligo."
+],
+[
+"articulations",
+"Contre le froid et le relâchement des nerfs, la paralysie faciale."
+],
+[
+"tete",
+"Sa préparation (anacardia) aiderait la mémoire, mais elle provoque obsessions et mélancolie."
+],
+[
+"bas",
+"En fumigation, assèche les hémorroïdes."
+]
+],
+"prec": "C'est un poison qui brûle les humeurs et peut tuer ; l'antidote cité est le babeurre et l'huile de noix.",
+"key": "1.7"
+},
+{
+"id": "borax",
+"fr": "Borax (natron)",
+"ar": "بورق",
+"alias": [
+"bawraq",
+"natron",
+"nitrum"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud et sec à la fin du 2e degré, vers le 3e.",
+"resume": "Sel plus fort que le sel commun, sans astringence ; celui d'Arménie et d'Afrique sont réputés. Il déterge fortement et incise les humeurs épaisses.",
+"usages": [
+[
+"peau",
+"En cataplasme, attire le sang en surface et colore le teint."
+],
+[
+"plaies",
+"Contre les démangeaisons et la gale, surtout au vinaigre."
+],
+[
+"articulations",
+"En cérat contre la paralysie et les nerfs tordus."
+],
+[
+"tete",
+"Contre les pellicules ; avec miel dans l'oreille, contre la surdité et les bourdonnements."
+],
+[
+"digestion",
+"Avec des figues, en cataplasme contre l'hydropisie."
+],
+[
+"bas",
+"Relâche le ventre, calme les coliques, aide à chasser les vers."
+],
+[
+"poisons",
+"Contre l'étouffement par les champignons, la morsure de chien enragé et les cantharides."
+]
+],
+"prec": "Mauvais pour l'estomac ; mangé souvent, il assombrit le teint.",
+"key": "1.8"
+},
+{
+"id": "oignon",
+"fr": "Oignon",
+"ar": "بصل",
+"alias": [
+"basal",
+"allium cepa"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud au 3e degré, avec une humidité superflue.",
+"resume": "Piquant, un peu amer et astringent ; le long, le rouge, le sec et le cru sont les plus forts. Il incise, ouvre, attire le sang en surface et protège des eaux nuisibles.",
+"usages": [
+[
+"peau",
+"Colore le visage ; frotté sur la pelade ; au sel, enlève les verrues."
+],
+[
+"plaies",
+"Son jus nettoie les ulcères sales."
+],
+[
+"tete",
+"Prisé, nettoie la tête ; dans l'oreille contre bourdonnement et pus."
+],
+[
+"yeux",
+"Son jus éclaircit la vue et serait utile au début de la cataracte."
+],
+[
+"poitrine",
+"Avec du miel, contre l'angine."
+],
+[
+"digestion",
+"Cru et amer, il fortifie l'estomac."
+],
+[
+"bas",
+"Stimule le désir, fait venir les règles, relâche le ventre, ouvre les hémorroïdes."
+],
+[
+"poisons",
+"Avec sel et rue sur la morsure de chien enragé."
+]
+],
+"prec": "Donne mal de tête ; en excès, il alourdit et nuirait à l'esprit.",
+"key": "1.9"
+},
+{
+"id": "amarante",
+"fr": "Amarante (bette du Yémen)",
+"ar": "البقلة اليمانية",
+"alias": [
+"baqla yamaniyya",
+"amaranthus"
+],
+"lettre": "Bāʾ",
+"nature": "Froide et humide au 2e degré (Galien).",
+"resume": "Légume très aqueux et presque sans goût, encore plus rafraîchissant que la laitue ; peu nourrissant.",
+"usages": [
+[
+"plaies",
+"En cataplasme sur les tumeurs chaudes."
+],
+[
+"tete",
+"Son jus à l'huile de rose contre la céphalée due au soleil."
+],
+[
+"poitrine",
+"Calme la toux, surtout cuit avec huile d'amande et jus de grenade."
+]
+],
+"prec": "",
+"key": "1.10"
+},
+{
+"id": "bulbe-comestible",
+"fr": "Bulbe comestible (bulbus)",
+"ar": "بلبوس",
+"alias": [
+"bulbus",
+"muscari",
+"oignon de vipère"
+],
+"lettre": "Bāʾ",
+"nature": "Proche de l'oignon, peut-être sec au 1er degré.",
+"resume": "Petit bulbe proche de celui du narcisse. Il gonfle et rend la langue rugueuse.",
+"usages": [
+[
+"peau",
+"Au soleil contre les taches ; avec jaune d'œuf sur les verrues."
+],
+[
+"articulations",
+"Au vinaigre sur la goutte, les douleurs articulaires et les nerfs tordus."
+],
+[
+"tete",
+"Contre pellicules et plaies superficielles de la tête."
+],
+[
+"yeux",
+"Avec jaune d'œuf pour l'œil injecté ; au vinaigre pour la fistule lacrymale."
+],
+[
+"digestion",
+"Le doux rouge est bon pour l'estomac et aide la digestion."
+],
+[
+"bas",
+"Stimule le désir."
+]
+],
+"prec": "Mal digéré, il donne coliques et ballonnements.",
+"key": "1.11"
+},
+{
+"id": "psyllium",
+"fr": "Psyllium",
+"ar": "بزر قطونا",
+"alias": [
+"bazr qatuna",
+"plantago psyllium"
+],
+"lettre": "Bāʾ",
+"nature": "Froid et humide au 2e degré.",
+"resume": "Graines d'hiver ou d'été ; les meilleures sont pleines et coulent dans l'eau. Son mucilage rafraîchit et adoucit.",
+"usages": [
+[
+"plaies",
+"Au vinaigre sur les tumeurs chaudes, l'érysipèle et le zona."
+],
+[
+"articulations",
+"Au vinaigre et huile de rose sur les nerfs tordus, la goutte et les articulations chaudes."
+],
+[
+"tete",
+"En cataplasme contre la céphalée chaude."
+],
+[
+"poitrine",
+"Adoucit beaucoup la poitrine."
+],
+[
+"digestion",
+"Son mucilage à l'huile de rose calme la soif intense bilieuse."
+],
+[
+"bas",
+"Grillé, il resserre le ventre (surtout chez l'enfant) ; son mucilage à l'huile de violette relâche."
+],
+[
+"fievres",
+"Bu, il calme l'ardeur des fièvres chaudes."
+]
+],
+"prec": "",
+"key": "1.12"
+},
+{
+"id": "buyanis",
+"fr": "Buyanis (racine résineuse)",
+"ar": "بويانس",
+"alias": [
+"buyanis"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud au 3e degré, sec.",
+"resume": "Plante surtout employée pour sa racine, sa gomme et son suc ; résolutive.",
+"usages": [
+[
+"articulations",
+"Très convenable aux nerfs."
+],
+[
+"poitrine",
+"Contre les humeurs épaisses de la poitrine et les ulcères du poumon."
+],
+[
+"digestion",
+"En onction contre la dureté de la rate."
+]
+],
+"prec": "",
+"key": "1.13"
+},
+{
+"id": "dattes-vertes",
+"fr": "Dattes vertes (busr et balah)",
+"ar": "بسروبلح",
+"alias": [
+"busr",
+"balah",
+"dattes non mûres"
+],
+"lettre": "Bāʾ",
+"nature": "Froides et sèches au 2e degré.",
+"resume": "Dattes avant maturité, propres aux pays chauds ; astringentes et peu nourrissantes.",
+"usages": [
+[
+"tete",
+"Bonnes pour les gencives."
+],
+[
+"digestion",
+"Tonifient l'estomac mais se digèrent lentement et obstruent le foie."
+],
+[
+"bas",
+"Resserrent le ventre ; au vinaigre âpre, arrêtent les pertes utérines et les saignements d'hémorroïdes."
+]
+],
+"prec": "Gonflent, surtout si l'on boit de l'eau après ; mauvaises pour la poitrine ; en excès, provoquent frissons et humeurs épaisses.",
+"key": "1.14"
+}
+]
