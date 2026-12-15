@@ -3209,5 +3209,983 @@
 ],
 "prec": "Gonflent, surtout si l'on boit de l'eau après ; mauvaises pour la poitrine ; en excès, provoquent frissons et humeurs épaisses.",
 "key": "1.14"
+},
+{
+"id": "bunk",
+"fr": "Bunk (bois aromatique)",
+"ar": "بنك",
+"alias": [
+"bunk"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud et sec au 1er degré (certains le disent froid).",
+"resume": "Substance apportée d'Inde et du Yémen ; la meilleure est jaune, légère et parfumée. Elle fortifie les organes.",
+"usages": [
+[
+"peau",
+"Nettoie la peau, assèche l'humidité sous-cutanée et parfume le corps."
+],
+[
+"digestion",
+"Bonne pour l'estomac."
+]
+],
+"prec": "Trouble l'esprit.",
+"key": "1.15"
+},
+{
+"id": "melon",
+"fr": "Melon",
+"ar": "بطيخ",
+"alias": [
+"bittikh",
+"pastèque",
+"cucumis melo"
+],
+"lettre": "Bāʾ",
+"nature": "Froid au début du 2e degré, humide à la fin ; graines séchées plutôt desséchantes.",
+"resume": "Fruit bien connu ; le mûr est léger, le vert plus lourd. Il déterge, surtout ses graines, et se transforme dans l'estomac en l'humeur qu'il y trouve.",
+"usages": [
+[
+"peau",
+"Nettoie la peau, contre les taches et le vitiligo (pulpe pétrie à la farine de blé et séchée)."
+],
+[
+"yeux",
+"L'écorce collée au front empêcherait les écoulements vers l'œil."
+],
+[
+"bas",
+"Fait uriner, aide contre les petits calculs des reins et de la vessie."
+]
+],
+"prec": "Doit suivre un autre aliment, sinon il donne nausée et vomissement ; mal digéré, il cause une indigestion aiguë et peut tourner en poison dans l'estomac : il faut alors l'évacuer vite.",
+"key": "1.16"
+},
+{
+"id": "uf",
+"fr": "Œuf",
+"ar": "بيض",
+"alias": [
+"bayd"
+],
+"lettre": "Bāʾ",
+"nature": "Tendant au tempéré ; blanc plutôt froid, jaune plutôt chaud, tous deux humides.",
+"resume": "Le meilleur est l'œuf de poule frais, peu cuit (mollet) ; le jaune est la meilleure partie. Le blanc adoucit les douleurs piquantes.",
+"usages": [
+[
+"peau",
+"Le blanc protège du soleil ; le jaune cuit au miel contre les taches."
+],
+[
+"plaies",
+"Le blanc contre les brûlures (feu ou eau chaude), appliqué avec de la laine."
+],
+[
+"articulations",
+"Adoucissent les nerfs, utiles dans les douleurs articulaires."
+],
+[
+"yeux",
+"Le blanc calme la douleur de l'œil ; le jaune au safran et à l'huile de rose contre les élancements."
+],
+[
+"poitrine",
+"Mollet contre la gorge irritée, la toux, l'enrouement et le crachement de sang."
+],
+[
+"digestion",
+"Cuit dans le vinaigre, empêche les humeurs de descendre vers l'estomac."
+],
+[
+"bas",
+"Cuit dans le vinaigre contre la diarrhée ; le jaune cru contre les ulcères des reins et de la vessie."
+]
+],
+"prec": "L'œuf de cane serait de mauvaise humeur ; l'œuf dur se digère lentement.",
+"key": "1.17"
+},
+{
+"id": "bel",
+"fr": "Bel (concombre indien)",
+"ar": "بل",
+"alias": [
+"bel",
+"aegle marmelos"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud et sec au 2e degré (certains disent au 3e).",
+"resume": "Fruit indien amer qui rappelle le gingembre. Astringent, il fortifie les viscères.",
+"usages": [
+[
+"digestion",
+"Réveille le feu de l'estomac, aide contre le vomissement ; entre dans les digestifs (jawarishn)."
+],
+[
+"bas",
+"Resserre le ventre et dissipe les gaz."
+]
+],
+"prec": "",
+"key": "1.18"
+},
+{
+"id": "belleric",
+"fr": "Belléric (myrobolan bellirique)",
+"ar": "يليلج",
+"alias": [
+"balilaj",
+"terminalia bellirica"
+],
+"lettre": "Bāʾ",
+"nature": "Froid au 1er degré, sec au 2e.",
+"resume": "Fruit proche de l'amla, à l'amande douce comme la noisette. Il déterge, subtilise et resserre.",
+"usages": [
+[
+"digestion",
+"Rien ne tonifie mieux l'estomac : contre son relâchement et son humidité."
+],
+[
+"bas",
+"Relâche plutôt doucement (avis partagés) ; très utile au rectum et à l'anus."
+]
+],
+"prec": "",
+"key": "1.19"
+},
+{
+"id": "melisse",
+"fr": "Mélisse",
+"ar": "باذرنجبويه",
+"alias": [
+"badharanjbuya",
+"citronnelle",
+"melissa officinalis"
+],
+"lettre": "Bāʾ",
+"nature": "Chaude et sèche au 2e degré.",
+"resume": "Plante aromatique utile dans toutes les affections phlegmatiques et mélancoliques.",
+"usages": [
+[
+"peau",
+"Parfume beaucoup l'haleine."
+],
+[
+"tete",
+"Débouche le cerveau et chasse la mauvaise haleine."
+],
+[
+"poitrine",
+"Réjouit et fortifie le cœur, chasse les palpitations."
+],
+[
+"digestion",
+"Aide la digestion et calme le hoquet."
+]
+],
+"prec": "",
+"key": "1.20"
+},
+{
+"id": "aubergine",
+"fr": "Aubergine",
+"ar": "باذنجان",
+"alias": [
+"badhinjan",
+"solanum melongena"
+],
+"lettre": "Bāʾ",
+"nature": "Selon Avicenne, plutôt chaude et sèche au 2e degré.",
+"resume": "Légume bien connu ; la récente est plus sûre que la vieille.",
+"usages": [
+[
+"bas",
+"La poudre des pédoncules séchés à l'ombre, en onction, est utile contre les hémorroïdes ; cuite à l'huile elle relâche, au vinaigre elle resserre."
+]
+],
+"prec": "Avicenne la juge mauvaise : elle produirait de l'humeur noire, des obstructions, des maux de tête, des taches et ternirait le teint.",
+"key": "1.21"
+},
+{
+"id": "bahwamij",
+"fr": "Bahwamij (plante aromatique)",
+"ar": "بهوامج",
+"alias": [
+"bahwamij"
+],
+"lettre": "Bāʾ",
+"nature": "Non précisé.",
+"resume": "Plante odorante dont la lotion dissipe les gaz où qu'ils soient.",
+"usages": [
+[
+"tete",
+"Ses fleurs et ses feuilles respirées contre les vents épais dans la tête."
+],
+[
+"bas",
+"Relâche le ventre."
+]
+],
+"prec": "",
+"key": "1.22"
+},
+{
+"id": "buzidan",
+"fr": "Buzidan (racine indienne)",
+"ar": "بوزيدان",
+"alias": [
+"buzidan"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud au 2e degré, sec au 1er.",
+"resume": "Bois indien proche du behen ; le bon est blanc, épais, rugueux et strié. Il subtilise.",
+"usages": [
+[
+"articulations",
+"Contre les douleurs articulaires et la goutte."
+],
+[
+"poisons",
+"Utile contre les poisons."
+]
+],
+"prec": "",
+"key": "1.23"
+},
+{
+"id": "baranj-kabuli",
+"fr": "Baranj kabuli (embelia)",
+"ar": "برنك الكابلي",
+"alias": [
+"baranj kabuli",
+"embelia ribes"
+],
+"lettre": "Bāʾ",
+"nature": "Non précisé.",
+"resume": "Graine indienne ou du Sind ; les petites sont meilleures.",
+"usages": [
+[
+"articulations",
+"Excellent pour extraire le phlegme des articulations."
+],
+[
+"bas",
+"Évacue le phlegme des intestins et chasse les vers, surtout le ténia."
+]
+],
+"prec": "",
+"key": "1.24"
+},
+{
+"id": "sureau",
+"fr": "Sureau (buqisa)",
+"ar": "بوقيصا",
+"alias": [
+"buqisa",
+"sambucus"
+],
+"lettre": "Bāʾ",
+"nature": "Froid.",
+"resume": "Détersif et un peu astringent ; le fruit contient un suc.",
+"usages": [
+[
+"peau",
+"Éclaircit le visage."
+],
+[
+"plaies",
+"En poudre sur la gale ulcérée ; recolle les plaies ; lotion de racine et de feuilles sur les fractures."
+],
+[
+"bas",
+"L'écorce épaisse évacue le phlegme."
+]
+],
+"prec": "",
+"key": "1.25"
+},
+{
+"id": "il-de-buf",
+"fr": "Œil-de-bœuf (bahar)",
+"ar": "بهار",
+"alias": [
+"bahar",
+"buphthalmum",
+"anthémis jaune"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud au 2e degré, sec au 1er.",
+"resume": "Fleur aux pétales jaunes et au cœur rouge, plus charnue que la camomille.",
+"usages": [
+[
+"tete",
+"Respirée, contre les vents épais dans la tête."
+]
+],
+"prec": "",
+"key": "1.26"
+},
+{
+"id": "molene",
+"fr": "Molène (bouillon-blanc)",
+"ar": "بوصير",
+"alias": [
+"busir",
+"verbascum"
+],
+"lettre": "Bāʾ",
+"nature": "Non précisé (résolutive).",
+"resume": "Résout, surtout l'espèce à fleur dorée, et déterge modérément.",
+"usages": [
+[
+"peau",
+"L'espèce sauvage dorerait les cheveux."
+],
+[
+"plaies",
+"Décoction des feuilles sur les tumeurs ; au miel sur les plaies."
+],
+[
+"articulations",
+"Décoction contre les contusions musculaires."
+],
+[
+"tete",
+"En bain de bouche contre la douleur dentaire."
+],
+[
+"yeux",
+"Décoction contre l'ophtalmie chaude."
+],
+[
+"poitrine",
+"Décoction contre la toux ancienne."
+],
+[
+"bas",
+"Contre la diarrhée ancienne."
+]
+],
+"prec": "",
+"key": "1.27"
+},
+{
+"id": "jusquiame",
+"fr": "Jusquiame",
+"ar": "بنج",
+"alias": [
+"banj",
+"henbane",
+"hyoscyamus"
+],
+"lettre": "Bāʾ",
+"nature": "Noire froide et sèche à la fin du 3e degré, blanche au début.",
+"resume": "Plante narcotique : la blanche est la seule employée, la noire est à éviter toujours. Elle engourdit, arrête les saignements et calme les douleurs lancinantes.",
+"usages": [
+[
+"plaies",
+"Calme la douleur des tumeurs, contre l'érysipèle et les tumeurs des testicules."
+],
+[
+"articulations",
+"Utilisée contre la goutte."
+],
+[
+"tete",
+"Son suc contre la douleur d'oreille et des dents."
+],
+[
+"yeux",
+"Calme les douleurs oculaires sévères ; en onction sur le front, empêche les écoulements."
+],
+[
+"poitrine",
+"Contre le crachement de sang excessif et les tumeurs du sein."
+],
+[
+"bas",
+"Contre la douleur et le saignement de l'utérus."
+]
+],
+"prec": "C'est un poison : il trouble l'esprit, abolit la mémoire, provoque étouffement et folie. Toxique même à petite dose : ne jamais en consommer.",
+"key": "1.28"
+},
+{
+"id": "bunqusa",
+"fr": "Bunqusa (légume proche de la lentille)",
+"ar": "بنقسة",
+"alias": [
+"bunqusa"
+],
+"lettre": "Bāʾ",
+"nature": "Tempéré, tendant au sec.",
+"resume": "Proche de la lentille, plus difficile à digérer ; astringent.",
+"usages": [
+[
+"articulations",
+"En cataplasme sur les hernies des enfants."
+],
+[
+"bas",
+"Resserre le ventre."
+]
+],
+"prec": "Produit de l'humeur noire.",
+"key": "1.29"
+},
+{
+"id": "canard",
+"fr": "Canard",
+"ar": "بط",
+"alias": [
+"batt",
+"oie",
+"canard domestique"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud, le plus chaud des oiseaux domestiques.",
+"resume": "Sa graisse est la meilleure des graisses d'oiseaux pour calmer la douleur et les brûlures profondes ; son gésier est très nourrissant.",
+"usages": [
+[
+"peau",
+"Sa graisse éclaircit le teint ; sa chair fait grossir."
+],
+[
+"poitrine",
+"Éclaircit la voix."
+],
+[
+"bas",
+"Augmente le désir et le sperme."
+]
+],
+"prec": "Viande lourde et lente à digérer ; elle échauffe et peut donner de la fièvre aux tempéraments chauds.",
+"key": "1.30"
+},
+{
+"id": "capillaire",
+"fr": "Capillaire (cheveu-de-Vénus)",
+"ar": "برشياوشان",
+"alias": [
+"barshiyawashan",
+"adiantum capillus-veneris"
+],
+"lettre": "Bāʾ",
+"nature": "Tempéré (Galien), un peu chaud et sec selon Avicenne.",
+"resume": "Fine plante des bords d'eau et des puits, qui perd vite sa force. Elle résout, subtilise, ouvre et retient un peu.",
+"usages": [
+[
+"peau",
+"Sa cendre au vinaigre et à l'huile contre la pelade ; avec huile de myrte, fait pousser les cheveux et empêche leur chute."
+],
+[
+"plaies",
+"Contre les abcès, les fistules et les ulcères humides."
+],
+[
+"tete",
+"Contre les pellicules."
+],
+[
+"yeux",
+"Contre la fistule lacrymale."
+],
+[
+"poitrine",
+"Nettoie beaucoup le poumon et soulage la toux."
+]
+],
+"prec": "",
+"key": "1.31"
+},
+{
+"id": "basilic",
+"fr": "Basilic",
+"ar": "باذروج",
+"alias": [
+"badharuj",
+"hawk",
+"ocimum basilicum"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud du 1er au 2e degré, avec une humidité superflue.",
+"resume": "Herbe aux vertus contraires : il resserre, mais relâche s'il rencontre des humeurs. Il résout et mûrit, mais se gâte vite.",
+"usages": [
+[
+"plaies",
+"Au vinaigre et à l'huile de rose sur les tumeurs chaudes."
+],
+[
+"tete",
+"Son jus dans le nez contre le saignement ; contre la surdité."
+],
+[
+"yeux",
+"En cataplasme contre les élancements de l'œil ; son jus en collyre fortifierait la vue."
+]
+],
+"prec": "Mangé, il produirait de l'humeur noire et brouillerait la vue.",
+"key": "1.32"
+},
+{
+"id": "bretanique",
+"fr": "Bretanique (patience aquatique)",
+"ar": "برطانيقي",
+"alias": [
+"bartaniqi",
+"rumex"
+],
+"lettre": "Bāʾ",
+"nature": "Non précisé.",
+"resume": "Feuilles très astringentes, proches de celles de l'oseille sauvage.",
+"usages": [
+[
+"plaies",
+"Cicatrise plaies et ulcères."
+],
+[
+"tete",
+"Son jus est le meilleur remède contre les aphtes et les vieux ulcères de la bouche, surtout en sirop épais."
+]
+],
+"prec": "",
+"key": "1.33"
+},
+{
+"id": "bilun",
+"fr": "Bilun (euphorbe sauvage)",
+"ar": "بيلون",
+"alias": [
+"bilun",
+"euphorbe"
+],
+"lettre": "Bāʾ",
+"nature": "Non précisé (brûlante).",
+"resume": "Espèce d'euphorbe aux graines ardentes.",
+"usages": [
+[
+"bas",
+"Relâche le ventre."
+]
+],
+"prec": "Les euphorbes sont irritantes : purgatif violent.",
+"key": "1.34"
+},
+{
+"id": "pourpier",
+"fr": "Pourpier",
+"ar": "بقلة الحمقاء",
+"alias": [
+"baqlat al-hamqa",
+"portulaca oleracea"
+],
+"lettre": "Bāʾ",
+"nature": "Froid au 3e degré, humide à la fin du 2e.",
+"resume": "Herbe connue ; son jus est le plus actif. Elle arrête les saignements, apaise beaucoup la bile et nourrit peu.",
+"usages": [
+[
+"peau",
+"Frotté sur les verrues, il les enlève."
+],
+[
+"plaies",
+"En cataplasme sur les tumeurs chaudes et l'érysipèle."
+],
+[
+"tete",
+"Contre les boutons du cuir chevelu, la céphalée chaude et l'agacement des dents."
+],
+[
+"yeux",
+"Contre l'ophtalmie."
+],
+[
+"poitrine",
+"Son jus contre le crachement de sang."
+],
+[
+"digestion",
+"Contre l'inflammation de l'estomac et du foie et le vomissement bilieux."
+],
+[
+"bas",
+"En lavement contre la diarrhée et l'irritation intestinale."
+]
+],
+"prec": "En excès, il voile la vue ; il coupe l'appétit.",
+"key": "1.35"
+},
+{
+"id": "noisette",
+"fr": "Noisette",
+"ar": "بندق",
+"alias": [
+"bunduq",
+"corylus avellana"
+],
+"lettre": "Bāʾ",
+"nature": "Tendant au chaud et au sec.",
+"resume": "Plus nourrissante que la noix mais plus lente à digérer ; un peu plus astringente, elle donne des gaz.",
+"usages": [
+[
+"peau",
+"Sa coque brûlée teint les cheveux."
+],
+[
+"tete",
+"Grillée avec un peu de poivre, mûrit le rhume."
+],
+[
+"poitrine",
+"Au miel délayé, contre la toux ancienne."
+],
+[
+"bas",
+"Sa peau resserre le ventre."
+],
+[
+"poisons",
+"Avec figue et rue contre la piqûre de scorpion."
+]
+],
+"prec": "Donne mal de tête ; lente à digérer, elle peut faire vomir.",
+"key": "1.36"
+},
+{
+"id": "gattilier",
+"fr": "Gattilier (agnus-castus)",
+"ar": "بنجنكشت",
+"alias": [
+"banjankusht",
+"vitex agnus-castus"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud au 1er degré, sec au 3e.",
+"resume": "Arbuste des bords d'eau aux feuilles proches de l'olivier ; on emploie fleurs, feuilles et fruits. Il résout et chasse les gaz sans gonfler.",
+"usages": [
+[
+"peau",
+"Éclaircit le teint."
+],
+[
+"articulations",
+"En cataplasme sur les nerfs tordus ; contre la fatigue."
+],
+[
+"tete",
+"En cataplasme contre le mal de tête."
+],
+[
+"poitrine",
+"Augmente le lait tout en diminuant le sperme."
+],
+[
+"digestion",
+"Ouvre les obstructions du foie et de la rate, contre la dureté de la rate et l'hydropisie."
+]
+],
+"prec": "Bu, il donne mal de tête et somnolence.",
+"key": "1.37"
+},
+{
+"id": "polypode",
+"fr": "Polypode",
+"ar": "بسفايج",
+"alias": [
+"basfayij",
+"polypodium vulgare"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud au 2e degré, sec au 3e.",
+"resume": "Rhizome fin, noueux, à multiples ramifications, au goût sucré et astringent ; le meilleur est épais comme le petit doigt.",
+"usages": [
+[
+"articulations",
+"En cataplasme sur les nerfs tordus."
+],
+[
+"bas",
+"Évacue sans coliques l'humeur noire et le phlegme, souvent cuit dans un bouillon de coq."
+]
+],
+"prec": "Purgatif : à réserver à un usage encadré.",
+"key": "1.38"
+},
+{
+"id": "corail",
+"fr": "Corail",
+"ar": "بسد",
+"alias": [
+"bussadh",
+"corallium rubrum"
+],
+"lettre": "Bāʾ",
+"nature": "Froid au 1er degré, sec au 2e.",
+"resume": "Rouge, noir ou blanc ; il assèche fortement et arrête les saignements.",
+"usages": [
+[
+"plaies",
+"Ronge les chairs en excès."
+],
+[
+"yeux",
+"Calciné et lavé, fortifie l'œil, efface les cicatrices et aide le larmoiement."
+],
+[
+"poitrine",
+"Arrête le crachement de sang."
+],
+[
+"digestion",
+"À l'eau, contre la tumeur de la rate."
+],
+[
+"bas",
+"Contre les ulcères des intestins."
+]
+],
+"prec": "",
+"key": "1.39"
+},
+{
+"id": "aconit",
+"fr": "Aconit (bish)",
+"ar": "بيش: ms0426",
+"alias": [
+"bish",
+"aconitum"
+],
+"lettre": "Bāʾ",
+"nature": "Extrêmement chaud et sec.",
+"resume": "Poison mortel. Avicenne le cite pour la lèpre et le vitiligo, mais précise qu'une très petite quantité suffit à tuer.",
+"usages": [
+[
+"poisons",
+"Fiche donnée à titre d'histoire : poison mortel."
+]
+],
+"prec": "Poison mortel, même à très faible dose : ne jamais en consommer ni en appliquer.",
+"key": "1.40"
+},
+{
+"id": "gland-et-chataigne",
+"fr": "Gland et châtaigne",
+"ar": "بلوط",
+"alias": [
+"ballut",
+"shahballut",
+"quercus",
+"castanea"
+],
+"lettre": "Bāʾ",
+"nature": "Gland froid et sec au 2e degré ; châtaigne un peu chaude.",
+"resume": "Fruits astringents, surtout la peau intérieure du gland ; la châtaigne, plus douce, nourrit davantage.",
+"usages": [
+[
+"plaies",
+"Avec de la graisse, contre les indurations."
+],
+[
+"bas",
+"La peau intérieure arrête les saignements et la diarrhée."
+]
+],
+"prec": "Gonflent le bas-ventre ; la châtaigne se digère lentement.",
+"key": "1.41"
+},
+{
+"id": "macis",
+"fr": "Macis (fleur de muscade)",
+"ar": "بسباسة",
+"alias": [
+"basbasa",
+"macis",
+"myristica"
+],
+"lettre": "Bāʾ",
+"nature": "Chaud et sec au 2e degré.",
+"resume": "Enveloppe de la noix de muscade, en lames rougeâtres et parfumées. Elle dissipe les gaz et resserre.",
+"usages": [
+[
+"plaies",
+"En cérat, résout les indurations épaisses."
+],
+[
+"peau",
+"Parfume l'haleine."
+],
+[
+"tete",
+"Avec huile de violette dans le nez, contre la migraine due aux vents."
+],
+[
+"digestion",
+"Fortifie le foie et l'estomac."
+],
+[
+"bas",
+"Contre la diarrhée et l'irritation intestinale ; bonne pour l'utérus."
+]
+],
+"prec": "",
+"key": "1.42"
+},
+{
+"id": "graine-de-lin",
+"fr": "Graine de lin",
+"ar": "بزر كتان",
+"alias": [
+"bazr kattan",
+"linum usitatissimum"
+],
+"lettre": "Bāʾ",
+"nature": "Chaude au 1er degré, tempérée entre sec et humide.",
+"resume": "Proche du fenugrec : elle mûrit, déterge, adoucit et calme la douleur ; grillée, elle resserre.",
+"usages": [
+[
+"peau",
+"Avec natron et figue contre les taches ; au miel contre les ongles fendillés."
+],
+[
+"plaies",
+"Adoucit les tumeurs chaudes et dures, internes et externes."
+],
+[
+"articulations",
+"Contre les spasmes."
+],
+[
+"tete",
+"Sa fumée contre le rhume."
+],
+[
+"poitrine",
+"Contre la toux phlegmatique, surtout grillée."
+]
+],
+"prec": "Mauvaise pour l'estomac et gonflante.",
+"key": "1.43"
+},
+{
+"id": "papyrus",
+"fr": "Papyrus",
+"ar": "بردي",
+"alias": [
+"bardi",
+"cyperus papyrus"
+],
+"lettre": "Bāʾ",
+"nature": "Froid et sec.",
+"resume": "Plante dont on tire le papier ; brûlée, elle assèche davantage et arrête les saignements.",
+"usages": [
+[
+"plaies",
+"Saupoudré sur les plaies fraîches, les cicatrise ; contre fistules et ulcères rongeants."
+],
+[
+"tete",
+"Sa cendre contre les ulcères rongeants de la bouche."
+],
+[
+"poitrine",
+"Sa cendre arrête le crachement de sang."
+],
+[
+"bas",
+"Contre les hémorroïdes."
+]
+],
+"prec": "",
+"key": "1.44"
+},
+{
+"id": "feve",
+"fr": "Fève",
+"ar": "باقلاء",
+"alias": [
+"baqilla",
+"vicia faba"
+],
+"lettre": "Bāʾ",
+"nature": "Proche du tempéré, tendant au froid et au sec ; la fraîche est plus humide.",
+"resume": "Bonne nourriture selon Hippocrate, mais lente à digérer et très gonflante. Pour l'améliorer : bien la tremper, bien la cuire et la manger avec poivre, sel, thym et huile ; écossée, cuite puis écrasée, elle gonfle moins.",
+"usages": [
+[
+"peau",
+"Avec ses peaux, éclaircit le teint et les taches du visage."
+],
+[
+"plaies",
+"Coupée en deux et appliquée, arrête un saignement ; au vin sur la tumeur du testicule."
+],
+[
+"articulations",
+"Contre les spasmes musculaires ; cuite, en cataplasme sur la goutte."
+]
+],
+"prec": "Très gonflante ; produit des humeurs épaisses ; la fève fraîche peut donner des démangeaisons.",
+"key": "1.45"
+},
+{
+"id": "pavot-ecumeux",
+"fr": "Pavot écumeux (babilus)",
+"ar": "بابلس",
+"alias": [
+"babilus",
+"papaver"
+],
+"lettre": "Bāʾ",
+"nature": "Très chaud.",
+"resume": "Espèce de pavot qui purge comme les euphorbes.",
+"usages": [
+[
+"bas",
+"Purge le ventre."
+]
+],
+"prec": "Purgatif violent, à ne pas utiliser seul.",
+"key": "1.46"
+},
+{
+"id": "bulbe-de-zir",
+"fr": "Bulbe de zir (scille faible)",
+"ar": "بصل الزير",
+"alias": [
+"basal al-zir"
+],
+"lettre": "Bāʾ",
+"nature": "Non précisé.",
+"resume": "Bulbe proche de la scille par la force et le goût, mais plus faible ; il la remplace.",
+"usages": [
+[
+"poisons",
+"Bu ou en cataplasme avec des figues, contre les piqûres de scorpion et d'araignée."
+]
+],
+"prec": "",
+"key": "1.49"
+},
+{
+"id": "bush-darbandi",
+"fr": "Bush darbandi (dépôt d'Arménie)",
+"ar": "بوش دربندي",
+"alias": [
+"bush darbandi"
+],
+"lettre": "Bāʾ",
+"nature": "Non précisé.",
+"resume": "Dépôt rapporté d'Arménie, trouvé dans les sabots des moutons.",
+"usages": [
+[
+"plaies",
+"Sur les tumeurs et boutons chauds."
+],
+[
+"articulations",
+"Contre la goutte chaude."
+]
+],
+"prec": "",
+"key": "1.55"
 }
 ]
