@@ -4187,5 +4187,1061 @@
 ],
 "prec": "",
 "key": "1.55"
+},
+{
+"id": "noix",
+"fr": "Noix",
+"ar": "جوز",
+"alias": [
+"jawz",
+"juglans regia"
+],
+"lettre": "Jīm",
+"nature": "Chaude au 3e degré, sèche au début du 2e.",
+"resume": "Fruit bien connu ; grillée, elle resserre davantage. Feuilles et écorce sont astringentes et arrêtent les saignements.",
+"usages": [
+[
+"peau",
+"Fraîche, en cataplasme sur les bleus."
+],
+[
+"plaies",
+"Son cerneau mâché sur les tumeurs ulcérées ; sa gomme sur les ulcères chauds."
+],
+[
+"articulations",
+"Avec miel et rue sur les nerfs tordus."
+],
+[
+"tete",
+"Le jus tiède des feuilles dans l'oreille contre le pus."
+]
+],
+"prec": "Donne mal de tête ; pour les tempéraments chauds, l'accompagner d'oxymel.",
+"key": "2.0"
+},
+{
+"id": "noix-de-muscade",
+"fr": "Noix de muscade",
+"ar": "جوزبوا",
+"alias": [
+"jawzbuwa",
+"myristica fragrans"
+],
+"lettre": "Jīm",
+"nature": "Chaude et sèche de la fin du 2e au 3e degré.",
+"resume": "Noix de la taille d'une galle, facile à casser, parfumée et piquante ; un peu astringente.",
+"usages": [
+[
+"peau",
+"Efface les taches de rousseur et parfume l'haleine."
+],
+[
+"yeux",
+"Fortifie l'œil."
+],
+[
+"bas",
+"Resserre, fait uriner, aide la difficulté d'uriner et empêche le vomissement."
+]
+],
+"prec": "Ne pas en abuser : forte dose toxique.",
+"key": "2.1"
+},
+{
+"id": "castoreum",
+"fr": "Castoréum",
+"ar": "جندبيدستر",
+"alias": [
+"jundbadastar",
+"castoreum"
+],
+"lettre": "Jīm",
+"nature": "Chaud de la fin du 3e au 4e degré, sec au 2e.",
+"resume": "Sécrétion des glandes du castor, très réchauffante et subtile ; il dissipe les gaz.",
+"usages": [
+[
+"articulations",
+"En onction, réchauffe le corps."
+]
+],
+"prec": "Très échauffant ; souvent falsifié.",
+"key": "2.2"
+},
+{
+"id": "opopanax",
+"fr": "Opopanax (jawshir)",
+"ar": "جاوشير",
+"alias": [
+"jawshir",
+"opopanax"
+],
+"lettre": "Jīm",
+"nature": "Non précisé (chaud).",
+"resume": "Gomme-résine tirée de la racine d'une grande ombellifère aux fleurs jaunes ; blanche à la récolte, safranée en séchant.",
+"usages": [
+[
+"plaies",
+"Entre dans les emplâtres résolutifs."
+]
+],
+"prec": "",
+"key": "2.3"
+},
+{
+"id": "pignon-de-pin",
+"fr": "Pignon de pin",
+"ar": "جلوز",
+"alias": [
+"jalawz",
+"pinus pinea"
+],
+"lettre": "Jīm",
+"nature": "Tempéré, un peu chaud.",
+"resume": "Gros pignons, plus nourrissants que la noix mais plus lents à digérer ; trempés dans l'eau, ils perdent leur âcreté.",
+"usages": [
+[
+"digestion",
+"Nourriture forte et non mauvaise ; avec miel ou sucre selon le tempérament ; utile contre l'humidité corrompue des intestins."
+]
+],
+"prec": "Lent à digérer.",
+"key": "2.4"
+},
+{
+"id": "gentiane",
+"fr": "Gentiane",
+"ar": "جنطيانا",
+"alias": [
+"jintiyana",
+"gentiana lutea"
+],
+"lettre": "Jīm",
+"nature": "Chaude au 3e degré, sèche au 2e.",
+"resume": "Grande plante des hautes montagnes à racine amère, jaune à brune ; la meilleure vient du pays des Roums.",
+"usages": [
+[
+"poisons",
+"Avicenne la range parmi les remèdes contre poisons et morsures."
+]
+],
+"prec": "Très amère ; déconseillée pendant la grossesse.",
+"key": "2.5"
+},
+{
+"id": "jawz-jundum",
+"fr": "Jawz jundum",
+"ar": "جوز جندم",
+"alias": [
+"jawz jundum"
+],
+"lettre": "Jīm",
+"nature": "Rafraîchissant et un peu desséchant (Paul).",
+"resume": "Fruit qui arrête les saignements.",
+"usages": [
+[
+"peau",
+"Fait grossir."
+],
+[
+"plaies",
+"Guérit les dartres."
+],
+[
+"bas",
+"Stimule le désir."
+]
+],
+"prec": "",
+"key": "2.6"
+},
+{
+"id": "noix-de-cypres",
+"fr": "Noix de cyprès (cônes)",
+"ar": "جوز السرو",
+"alias": [
+"jawz al-sarw",
+"cupressus"
+],
+"lettre": "Jīm",
+"nature": "Non précisé (astringente).",
+"resume": "Cônes du cyprès.",
+"usages": [
+[
+"plaies",
+"En cataplasme sur les hernies et les tumeurs."
+]
+],
+"prec": "",
+"key": "2.7"
+},
+{
+"id": "jabalahank",
+"fr": "Jabalahank",
+"ar": "جبلاهنك",
+"alias": [
+"jabalahank"
+],
+"lettre": "Jīm",
+"nature": "Non précisé.",
+"resume": "Proche de l'hellébore ; ce serait la graine du turbith noir.",
+"usages": [
+[
+"bas",
+"Purge violemment."
+]
+],
+"prec": "Contient une force toxique : dangereux, ne pas utiliser.",
+"key": "2.8"
+},
+{
+"id": "noix-de-coco",
+"fr": "Noix de coco",
+"ar": "جوز هندي",
+"alias": [
+"jawz hindi",
+"narjil",
+"cocos nucifera"
+],
+"lettre": "Jīm",
+"nature": "Chaude au début du 2e degré, sèche au 1er ; fraîche, humide.",
+"resume": "La meilleure est fraîche, très blanche, avec une eau douce. Lourde mais de bonne nourriture.",
+"usages": [
+[
+"articulations",
+"Son huile vieille contre les douleurs du dos et des hanches."
+],
+[
+"digestion",
+"Lourde pour l'estomac mais nourrissante ; son huile fraîche vaut mieux que le beurre et n'alourdit pas l'estomac."
+],
+[
+"bas",
+"Augmente le désir ; son huile contre les hémorroïdes."
+]
+],
+"prec": "Attendre une heure avant de manger autre chose ; retirer la peau brune de l'amande.",
+"key": "2.9"
+},
+{
+"id": "peuplier-noir-et-ambre",
+"fr": "Peuplier noir et ambre",
+"ar": "جوز رومي: ويسمى أكيروس",
+"alias": [
+"jawz rumi",
+"aigeiros",
+"ambre"
+],
+"lettre": "Jīm",
+"nature": "Très chaud au 3e degré, sec au 1er.",
+"resume": "Selon Dioscoride, l'arbre laisserait couler une gomme qui durcit dans la rivière : l'ambre, parfumé quand on le frotte.",
+"usages": [
+[
+"tete",
+"Ses fruits au vinaigre contre l'épilepsie (Dioscoride)."
+],
+[
+"articulations",
+"Ses feuilles au vinaigre contre les élancements de la goutte."
+],
+[
+"digestion",
+"Sa gomme empêche les écoulements vers l'estomac."
+],
+[
+"bas",
+"Sa gomme retient les flux intestinaux."
+]
+],
+"prec": "",
+"key": "2.10"
+},
+{
+"id": "galle-de-tamaris",
+"fr": "Galle de tamaris",
+"ar": "جوز الطرفاء",
+"alias": [
+"jawz al-tarfa",
+"kazmazak",
+"tamarix"
+],
+"lettre": "Jīm",
+"nature": "Proche du tempéré, sec au 1er degré.",
+"resume": "Galle du tamaris, qui arrête les saignements.",
+"usages": [
+[
+"tete",
+"En bain de bouche au vinaigre contre la douleur dentaire."
+],
+[
+"digestion",
+"Décoction à l'eau et au vinaigre contre la dureté de la rate."
+]
+],
+"prec": "",
+"key": "2.11"
+},
+{
+"id": "fleur-de-grenadier",
+"fr": "Fleur de grenadier (balauste)",
+"ar": "جلنار",
+"alias": [
+"jullanar",
+"punica granatum"
+],
+"lettre": "Jīm",
+"nature": "Froide à la fin du 1er degré, sèche au 2e.",
+"resume": "Fleur du grenadier sauvage, rouge, blanche ou rose. Elle colle et arrête tous les écoulements.",
+"usages": [
+[
+"peau",
+"Bonne pour les gencives qui saignent."
+],
+[
+"plaies",
+"En poudre sur les plaies, vieux ulcères et blessures de la tête."
+],
+[
+"tete",
+"Raffermit les dents qui bougent."
+],
+[
+"poitrine",
+"Arrête fortement le crachement de sang."
+],
+[
+"bas",
+"Resserre le ventre ; contre les ulcères intestinaux et les pertes utérines."
+]
+],
+"prec": "Produit de l'humeur noire.",
+"key": "2.12"
+},
+{
+"id": "juft-afrand",
+"fr": "Juft afrand",
+"ar": "جفت أفرند",
+"alias": [
+"juft afrand"
+],
+"lettre": "Jīm",
+"nature": "Non précisé.",
+"resume": "Fruit en forme de cône surmonté de deux pointes, proche de l'amande.",
+"usages": [
+[
+"bas",
+"Augmente beaucoup le désir."
+]
+],
+"prec": "",
+"key": "2.13"
+},
+{
+"id": "gypse",
+"fr": "Gypse (plâtre)",
+"ar": "جبسين",
+"alias": [
+"jibsin",
+"jiss",
+"plâtre"
+],
+"lettre": "Jīm",
+"nature": "Froid et sec.",
+"resume": "Pierre lamellaire blanche et transparente ; collante et astringente, elle s'applique autour des saignements.",
+"usages": [
+[
+"tete",
+"En enduit sur le front, avec argile d'Arménie, arrête le saignement de nez."
+],
+[
+"yeux",
+"Avec blanc d'œuf, sur l'ophtalmie sanguine."
+]
+],
+"prec": "Avalé, c'est un poison qui étouffe : usage externe seulement.",
+"key": "2.14"
+},
+{
+"id": "germandree-tomenteuse",
+"fr": "Germandrée tomenteuse (ja'da)",
+"ar": "جعدة",
+"alias": [
+"ja'da",
+"teucrium polium"
+],
+"lettre": "Jīm",
+"nature": "Petite : chaude au 3e degré ; grande : chaude et sèche au 2e.",
+"resume": "Espèce d'armoise amère aux fleurs laineuses ; elle ouvre et subtilise, débouche toutes les obstructions internes.",
+"usages": [
+[
+"plaies",
+"Cicatrise les plaies fraîches ; sèche, contre les ulcères malins."
+]
+],
+"prec": "Amère et forte : usage prolongé déconseillé.",
+"key": "2.15"
+},
+{
+"id": "cur-de-palmier",
+"fr": "Cœur de palmier",
+"ar": "جمار",
+"alias": [
+"jummar",
+"palmier dattier"
+],
+"lettre": "Jīm",
+"nature": "Froid au 2e degré, sec au 1er.",
+"resume": "Moelle tendre du palmier, astringente.",
+"usages": [
+[
+"poitrine",
+"Contre la gorge irritée."
+],
+[
+"bas",
+"Arrête la diarrhée et les saignements."
+],
+[
+"poisons",
+"En cataplasme sur la piqûre de guêpe."
+]
+],
+"prec": "",
+"key": "2.16"
+},
+{
+"id": "sycomore",
+"fr": "Sycomore (figuier)",
+"ar": "جميز",
+"alias": [
+"jummayz",
+"ficus sycomorus"
+],
+"lettre": "Jīm",
+"nature": "Non précisé.",
+"resume": "Grand arbre proche du figuier, très laiteux, qui donne des fruits plusieurs fois par an ; ils ne mûrissent que si on les entaille.",
+"usages": [
+[
+"digestion",
+"Ses fruits se mangent en toute saison."
+]
+],
+"prec": "",
+"key": "2.17"
+},
+{
+"id": "nenuphar-de-riviere",
+"fr": "Nénuphar de rivière (jar al-nahr)",
+"ar": "جار النهر",
+"alias": [
+"jar al-nahr"
+],
+"lettre": "Jīm",
+"nature": "Froid et astringent.",
+"resume": "Plante aquatique à fleur proche du nénuphar.",
+"usages": [
+[
+"plaies",
+"Contre les ulcères malins et les démangeaisons."
+]
+],
+"prec": "",
+"key": "2.21"
+},
+{
+"id": "fromage",
+"fr": "Fromage",
+"ar": "جبن",
+"alias": [
+"jubn"
+],
+"lettre": "Jīm",
+"nature": "Frais : froid et humide au 2e degré ; vieux et salé : chaud et sec.",
+"resume": "Fait de lait frais ou caillé. Le meilleur est entre ferme et friable, doux et modérément salé.",
+"usages": [
+[
+"digestion",
+"Nourrissant ; le fromage frais est le plus facile."
+]
+],
+"prec": "Le vieux fromage salé est lourd et échauffant ; à limiter.",
+"key": "2.23"
+},
+{
+"id": "zedoaire",
+"fr": "Zédoaire (jadwar)",
+"ar": "جدوار",
+"alias": [
+"jadwar",
+"curcuma zedoaria"
+],
+"lettre": "Jīm",
+"nature": "Non précisé (chaud).",
+"resume": "Morceaux de racine proches de l'aristoloche ; il pousserait près de l'aconit et l'affaiblirait.",
+"usages": [
+[
+"poisons",
+"Avicenne en fait un antidote réputé de tous les poisons, vipère et aconit compris."
+]
+],
+"prec": "",
+"key": "2.24"
+},
+{
+"id": "carotte",
+"fr": "Carotte",
+"ar": "جزر",
+"alias": [
+"jazar",
+"daucus carota"
+],
+"lettre": "Jīm",
+"nature": "Chaude à la fin du 2e degré, humide au 1er.",
+"resume": "Plante bien connue ; la graine sauvage est la plus forte.",
+"usages": [
+[
+"plaies",
+"Graines et feuilles pilées sur les ulcères rongeants."
+]
+],
+"prec": "",
+"key": "2.25"
+},
+{
+"id": "roquette",
+"fr": "Roquette",
+"ar": "جرجير",
+"alias": [
+"jirjir",
+"eruca sativa"
+],
+"lettre": "Jīm",
+"nature": "Chaude au 3e degré, sèche au 1er.",
+"resume": "Sauvage ou cultivée ; ses graines remplacent la moutarde en cuisine.",
+"usages": [
+[
+"peau",
+"Graines ou jus contre les taches de rousseur et les marques d'ulcères."
+],
+[
+"poitrine",
+"Fait venir le lait."
+],
+[
+"digestion",
+"Aide à digérer."
+],
+[
+"bas",
+"Fait uriner ; stimule le désir, surtout ses graines."
+]
+],
+"prec": "Seule, elle donne mal de tête : la manger avec laitue, chicorée ou pourpier.",
+"key": "2.26"
+},
+{
+"id": "millet",
+"fr": "Millet",
+"ar": "جاورس",
+"alias": [
+"jawars",
+"panicum miliaceum"
+],
+"lettre": "Jīm",
+"nature": "Non précisé (asséchant).",
+"resume": "Proche du riz mais moins nourrissant ; il assèche sans piquer. Chauffé en sachet, il calme les douleurs.",
+"usages": [
+[
+"digestion",
+"Se digère lentement ; cuit au lait avec du beurre ou de l'huile d'amande, il nourrit mieux."
+],
+[
+"bas",
+"Chauffé en compresse contre les coliques ; fait uriner."
+]
+],
+"prec": "Mal préparé, il donne un sang de mauvaise qualité.",
+"key": "2.27"
+},
+{
+"id": "stramoine",
+"fr": "Stramoine (pomme épineuse)",
+"ar": "جوز مائل",
+"alias": [
+"jawz mathil",
+"datura"
+],
+"lettre": "Jīm",
+"nature": "Non précisé.",
+"resume": "Fruit épineux proche de la noix vomique : narcotique.",
+"usages": [
+[
+"poisons",
+"Fiche donnée à titre d'histoire : poison."
+]
+],
+"prec": "Poison narcotique : il endort, enivre, abîme le cerveau et le cœur, même à très petite dose. Ne jamais en consommer.",
+"key": "2.28"
+},
+{
+"id": "cannelle-de-chine",
+"fr": "Cannelle de Chine",
+"ar": "دارصيني",
+"alias": [
+"darsini",
+"cinnamomum cassia"
+],
+"lettre": "Dāl",
+"nature": "Chaude et sèche (au 3e degré selon la tradition).",
+"resume": "Nombreuses variétés selon leur origine ; la bonne, parfumée et un peu piquante, garde longtemps sa force.",
+"usages": [
+[
+"digestion",
+"Aide la digestion et réchauffe l'estomac."
+]
+],
+"prec": "Très échauffante à forte dose.",
+"key": "3.0"
+},
+{
+"id": "doronic",
+"fr": "Doronic",
+"ar": "درونج",
+"alias": [
+"darunaj",
+"doronicum"
+],
+"lettre": "Dāl",
+"nature": "Chaud et sec au 3e degré.",
+"resume": "Morceaux de racine noueux, blancs dedans et grisâtres dehors ; il chasse les gaz.",
+"usages": [
+[
+"poitrine",
+"Fortifie le cœur, très efficace contre les palpitations."
+],
+[
+"bas",
+"Dissipe les gaz de l'utérus."
+],
+[
+"poisons",
+"Bu ou en cataplasme avec des figues contre les poisons et les piqûres de scorpion et d'araignée."
+]
+],
+"prec": "",
+"key": "3.1"
+},
+{
+"id": "dar-shishaan",
+"fr": "Dar shishaan (genêt épineux)",
+"ar": "دار شييشعان",
+"alias": [
+"dar shishaan",
+"aspalathus"
+],
+"lettre": "Dāl",
+"nature": "Composé : chaud par son âcreté, astringent par son bois.",
+"resume": "Arbrisseau épineux utilisé en parfumerie ; le bon est lourd, rouge pourpre sous l'écorce et parfumé.",
+"usages": [
+[
+"plaies",
+"Astringent et réchauffant à la fois."
+]
+],
+"prec": "",
+"key": "3.2"
+},
+{
+"id": "gui",
+"fr": "Gui (glu)",
+"ar": "دبق",
+"alias": [
+"dibq",
+"viscum album"
+],
+"lettre": "Dāl",
+"nature": "Chaud et sec au 3e degré, mais n'échauffe qu'avec le temps.",
+"resume": "Baies collantes poussant sur le chêne, le pommier ou le poirier. Il attire fortement et résout les humeurs épaisses en profondeur.",
+"usages": [
+[
+"plaies",
+"En application, ramollit et résout."
+]
+],
+"prec": "Toxique par voie orale : usage externe seulement.",
+"key": "3.3"
+},
+{
+"id": "dadi",
+"fr": "Dadi (houblon ?)",
+"ar": "دادي",
+"alias": [
+"dadi"
+],
+"lettre": "Dāl",
+"nature": "Plutôt chaud et sec au 2e degré.",
+"resume": "Grain proche de l'orge, rougeâtre et amer, astringent ; il empêche le vin de dattes de s'aigrir.",
+"usages": [
+[
+"plaies",
+"Ramollit bien les indurations."
+],
+[
+"bas",
+"Resserre ; en bain de siège contre les douleurs et le relâchement de l'anus ; contre les hémorroïdes."
+],
+[
+"poisons",
+"Utile contre les poisons."
+]
+],
+"prec": "Déconseillé chez la femme enceinte.",
+"key": "3.5"
+},
+{
+"id": "poule-et-coq",
+"fr": "Poule et coq",
+"ar": "دجاج وديك",
+"alias": [
+"dajaj",
+"dik"
+],
+"lettre": "Dāl",
+"nature": "Non précisé.",
+"resume": "Viande bien connue. Le bouillon de vieux coq a des vertus particulières décrites par Galien. Les meilleurs coqs n'ont pas encore chanté, les meilleures poules n'ont pas encore pondu.",
+"usages": [
+[
+"digestion",
+"Les testicules de coq sont de bonne humeur et vite digérés."
+]
+],
+"prec": "Les volailles vieilles sont moins bonnes.",
+"key": "3.6"
+},
+{
+"id": "platane",
+"fr": "Platane",
+"ar": "دلب",
+"alias": [
+"dulb",
+"platanus orientalis"
+],
+"lettre": "Dāl",
+"nature": "Froid au 1er degré ; écorce et fruits très desséchants.",
+"resume": "Arbre dont l'écorce déterge et assèche.",
+"usages": [
+[
+"plaies",
+"Feuilles sur les tumeurs phlegmatiques et articulaires ; cendre sur les plaies sales ; écorce au vinaigre contre les brûlures."
+],
+[
+"articulations",
+"Feuilles contre les douleurs et tumeurs des genoux."
+],
+[
+"tete",
+"Écorce cuite au vinaigre contre la douleur dentaire."
+]
+],
+"prec": "La poussière de ses feuilles est mauvaise pour les sens.",
+"key": "3.8"
+},
+{
+"id": "laurier-rose",
+"fr": "Laurier-rose",
+"ar": "دفلى",
+"alias": [
+"difla",
+"nerium oleander"
+],
+"lettre": "Dāl",
+"nature": "Chaud au 3e degré, sec au 2e.",
+"resume": "Arbuste des bords de rivière aux fleurs rouges, très amer. Sa décoction répandue dans la maison tue puces et termites.",
+"usages": [
+[
+"plaies",
+"Feuilles en application externe sur les tumeurs."
+]
+],
+"prec": "Plante très toxique : ne jamais l'avaler, ni elle ni sa décoction.",
+"key": "3.9"
+},
+{
+"id": "poivre-long",
+"fr": "Poivre long",
+"ar": "دار فلفل",
+"alias": [
+"dar filfil",
+"piper longum"
+],
+"lettre": "Dāl",
+"nature": "Chaud au 3e degré, sec au 2e.",
+"resume": "Épis comme de petits doigts, au goût proche du poivre. Il résout et chasse les maladies froides.",
+"usages": [
+[
+"yeux",
+"Avec le jus de foie de chèvre grillé, contre la cécité nocturne."
+],
+[
+"digestion",
+"Aide à digérer, réveille et fortifie l'estomac."
+],
+[
+"bas",
+"Augmente le désir."
+]
+],
+"prec": "",
+"key": "3.10"
+},
+{
+"id": "laurier",
+"fr": "Laurier (dahmast)",
+"ar": "دهمست",
+"alias": [
+"dahmast",
+"laurus nobilis"
+],
+"lettre": "Dāl",
+"nature": "Chaud au 3e degré, sec au 2e.",
+"resume": "Laurier noble : on emploie les baies (les plus fortes), les feuilles et l'écorce de la racine.",
+"usages": [
+[
+"articulations",
+"Contre le relâchement des nerfs, la paralysie et la paralysie faciale."
+],
+[
+"tete",
+"En poudre, fait éternuer."
+],
+[
+"digestion",
+"Contre les tumeurs du foie et de la rate."
+],
+[
+"bas",
+"Contre les coliques."
+]
+],
+"prec": "",
+"key": "3.11"
+},
+{
+"id": "ivraie",
+"fr": "Ivraie (dawsar)",
+"ar": "دوسر",
+"alias": [
+"dawsar",
+"lolium"
+],
+"lettre": "Dāl",
+"nature": "Chaude au 1er degré, sèche au 2e.",
+"resume": "Herbe aux feuilles proches du blé ; son suc vaut mieux que la plante. Elle assèche et résout.",
+"usages": [
+[
+"plaies",
+"Ramollit les tumeurs qui durcissent."
+],
+[
+"peau",
+"Contre la pelade."
+],
+[
+"yeux",
+"Contre la fistule lacrymale."
+]
+],
+"prec": "",
+"key": "3.12"
+},
+{
+"id": "orme",
+"fr": "Orme",
+"ar": "دردار",
+"alias": [
+"dardar",
+"ulmus"
+],
+"lettre": "Dāl",
+"nature": "Non précisé (astringent, détersif).",
+"resume": "Arbre dont les vésicules contiennent un liquide où naissent des insectes ; les jeunes feuilles se mangent cuites.",
+"usages": [
+[
+"peau",
+"Le liquide des vésicules éclaircit le visage."
+],
+[
+"plaies",
+"Son écorce en bandage sur les coups et les plaies."
+]
+],
+"prec": "",
+"key": "3.13"
+},
+{
+"id": "deodar",
+"fr": "Déodar (cèdre de l'Himalaya)",
+"ar": "ديودار",
+"alias": [
+"diyudar",
+"cedrus deodara"
+],
+"lettre": "Dāl",
+"nature": "Sec au 3e degré, plus sec que chaud.",
+"resume": "Bois de pin indien, un peu piquant.",
+"usages": [
+[
+"articulations",
+"Excellent contre le relâchement des nerfs et la paralysie."
+],
+[
+"tete",
+"Contre les maladies froides du cerveau."
+],
+[
+"bas",
+"Fragmente les calculs des reins et de la vessie ; en bain de siège contre le relâchement de l'anus."
+]
+],
+"prec": "Son lait (résine) donne soif.",
+"key": "3.14"
+},
+{
+"id": "daucus-de-crete",
+"fr": "Daucus de Crète (duqu)",
+"ar": "دوقوا",
+"alias": [
+"duqu",
+"daucus"
+],
+"lettre": "Dāl",
+"nature": "Chaud au 3e degré, sec au début.",
+"resume": "Plante très apéritive.",
+"usages": [
+[
+"bas",
+"Fait uriner et fait venir les règles."
+]
+],
+"prec": "Déconseillé pendant la grossesse.",
+"key": "3.17"
+},
+{
+"id": "sang-dragon",
+"fr": "Sang-dragon",
+"ar": "دم الآخوين",
+"alias": [
+"dam al-akhawayn",
+"dracaena"
+],
+"lettre": "Dāl",
+"nature": "Peu chaud (certains le disent froid), sec au 2e degré.",
+"resume": "Résine rouge bien connue ; elle retient et arrête les saignements.",
+"usages": [
+[
+"plaies",
+"Recolle les plaies et ulcères frais."
+],
+[
+"digestion",
+"Fortifie l'estomac."
+],
+[
+"bas",
+"Resserre ; contre l'irritation intestinale et les fissures anales."
+]
+],
+"prec": "",
+"key": "3.18"
+},
+{
+"id": "croton",
+"fr": "Croton (dand)",
+"ar": "دند",
+"alias": [
+"dand",
+"croton tiglium"
+],
+"lettre": "Dāl",
+"nature": "Non précisé (purgatif violent).",
+"resume": "Graines de Chine, d'Inde ou d'Arabie ; celles de Chine sont les plus fortes. Le contact de la graine décolore les lèvres.",
+"usages": [
+[
+"bas",
+"Purgatif très violent."
+]
+],
+"prec": "Toxique et très irritant : ne jamais en consommer.",
+"key": "3.19"
+},
+{
+"id": "francolin",
+"fr": "Francolin",
+"ar": "دراج",
+"alias": [
+"durraj"
+],
+"lettre": "Dāl",
+"nature": "Non précisé (viande légère).",
+"resume": "Oiseau de chair meilleure et plus légère que la perdrix.",
+"usages": [
+[
+"tete",
+"Sa chair aiderait l'esprit et la compréhension."
+],
+[
+"bas",
+"Augmente beaucoup le sperme."
+]
+],
+"prec": "",
+"key": "3.23"
+},
+{
+"id": "dar-kisa",
+"fr": "Dar kisa (écorce indienne)",
+"ar": "دار كيسة",
+"alias": [
+"dar kisa"
+],
+"lettre": "Dāl",
+"nature": "Non précisé (très astringente).",
+"resume": "Écorce indienne très astringente.",
+"usages": [
+[
+"poitrine",
+"Contre le crachement de sang et la pleurésie ; éclaircit la voix."
+],
+[
+"bas",
+"Contre les ulcères des intestins."
+]
+],
+"prec": "",
+"key": "3.24"
+},
+{
+"id": "polypode-du-chene",
+"fr": "Polypode du chêne (dryopteris)",
+"ar": "در وبطارس",
+"alias": [
+"darubatris",
+"dryopteris"
+],
+"lettre": "Dāl",
+"nature": "Très chaud et sec.",
+"resume": "Fougère qui s'enroule sur les vieux chênes, au goût sucré, âcre et amer.",
+"usages": [
+[
+"peau",
+"Fait tomber les poils par son âcreté."
+],
+[
+"articulations",
+"Utile, dit-on, contre la paralysie."
+]
+],
+"prec": "Irritant pour la peau.",
+"key": "3.25"
 }
 ]
