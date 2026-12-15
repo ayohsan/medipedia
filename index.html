@@ -1,47 +1,144 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medipedia - Recherche PDF</title>
-    <link rel="stylesheet" href="public/assets/css/styles.css">
-</head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medipedia</title>
+<meta name="claude:search" content="Moteur de recherche dans le Canon de la médecine d'Avicenne : on tape une plante, une épice, un fruit ou un trouble et on obtient des fiches en français avec le nom arabe, la nature selon les humeurs et les usages par partie du corps. Interface verte et blanche avec un grand champ de recherche, des filtres par partie du corps et des fiches détaillées. Encyclopédie des remèdes simples, herbier médical historique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&display=swap">
 <style>
-    body {
-        background-image: url('public/assets/images/herbal-medicine-bg.jpg');
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-        background-attachment: fixed;
-        position: relative;
-    }
-
-    body::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background-color: rgba(255, 255, 255, 0.85); /* Fond semi-transparent */
-        z-index: -1;
-    }
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#18231d,#e8efe9);--mute:light-dark(#4c5a52,#a9b8ae);--leaf:light-dark(#1f5c3d,#174a31);--leafk:light-dark(#e7f1eb,#1b2d23);--line:light-dark(#dbe6df,#2a3d32);--saf:light-dark(#b8740f,#e8a83a);--card:light-dark(#ffffff,#14241b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;line-height:1.1;margin:0}
+.ar{font-family:Amiri,serif;direction:rtl}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-
+</head>
 <body>
-    <div class="container">
-        <div id="searchContainer" class="search-container">
-            <h1>Medipedia</h1>
-            <form id="searchForm">
-                <input type="text" id="keyword" placeholder="Entrez une maladie, une plante, une épice, un fruit ou un légume">
-                <button type="submit">Rechercher</button>
-            </form>
-        </div>
-        <div id="resultContainer" class="result-container">
-            <button id="backButton" class="back-button">Retour</button>
-            <div id="response"></div>
-        </div>
-    </div>
-    <script src="public/assets/js/script.js"></script>
+
+<style>
+.hero{background:var(--leaf);color:#fff;padding:44px 0 34px}
+.hero h1{font-size:clamp(34px,6vw,52px)}
+.hero p{margin:10px 0 22px;max-width:620px;color:#d7e8dd;font-size:17px}
+.sbox{display:flex;gap:8px;background:#fff;border-radius:14px;padding:6px;max-width:720px}
+.sbox input{flex:1;border:0;padding:12px 14px;font-size:17px;color:#18231d;background:transparent;border-radius:10px}
+.sbox input:focus{outline:none}
+.sbox button{background:var(--saf);color:#fff;border:0;border-radius:10px;padding:0 20px;font-weight:600;cursor:pointer;min-height:44px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips button{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px;font-size:14px}
+.chips button.on{background:#fff;color:#1f5c3d;border-color:#fff}
+</style>
+<header class="hero">
+<div class="wrap">
+<h1>Medipedia</h1>
+<p>Cherchez une plante, une épice, un fruit ou un trouble : retrouvez ce qu'en dit le Canon de la médecine d'Avicenne (XIᵉ siècle), en français.</p>
+<form class="sbox" id="f" role="search">
+<label for="q" style="position:absolute;left:-9999px">Rechercher</label>
+<input id="q" type="search" placeholder="Ex. miel, toux, زنجبيل, maux de tête…" autocomplete="off">
+<button type="submit">Rechercher</button>
+</form>
+<div class="chips" id="dom" aria-label="Filtrer par partie du corps"></div>
+</div>
+</header>
+
+<style>
+.warn{background:var(--leafk);border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}
+.warn .wrap{padding-top:12px;padding-bottom:12px}
+.warn b{color:var(--ink)}
+</style>
+<div class="warn"><div class="wrap"><b>Texte historique, pas un avis médical.</b> Le Canon reflète la médecine des humeurs du XIᵉ siècle. Ne remplacez jamais un traitement ni l'avis d'un médecin ou d'un pharmacien par ces informations.</div></div>
+
+<style>
+main{padding:28px 0 48px}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--mute);font-size:14px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:left;cursor:pointer;color:var(--ink);display:flex;flex-direction:column;gap:6px}
+.card:hover{border-color:var(--leaf)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.card h3{font-size:21px}
+.card .ar{font-size:24px;color:var(--leaf)}
+:root[data-theme=dark] .card .ar{color:#8fd1a9}
+.card p{margin:0;font-size:14px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tags span{font-size:12px;background:var(--leafk);color:var(--ink);border-radius:999px;padding:2px 9px}
+.empty{padding:30px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:16px}
+mark{background:#f6dfae;color:#18231d;border-radius:3px;padding:0 2px}
+</style>
+<main class="wrap">
+<div class="meta"><span id="count"></span><span id="sample"></span></div>
+<div class="grid" id="res"></div>
+</main>
+
+<style>
+.ov{position:fixed;inset:0;background:rgba(10,20,14,.55);display:none;align-items:flex-start;justify-content:center;padding:24px 12px;overflow-y:auto;z-index:10}
+.ov.open{display:flex}
+.fiche{background:var(--bg);color:var(--ink);border-radius:20px;max-width:760px;width:100%;overflow:hidden}
+.fh{background:var(--leaf);color:#fff;padding:22px 24px;display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.fh h2{font-size:clamp(28px,5vw,40px)}
+.fh .ar{font-size:34px;color:#f3d9a4}
+.fh button{background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:10px;min-width:44px;min-height:44px;font-size:22px;cursor:pointer}
+.fb{padding:22px 24px;display:flex;flex-direction:column;gap:18px}
+.nat{border-left:0;background:var(--leafk);border-radius:12px;padding:12px 14px}
+.nat b{display:block;font-size:13px;color:var(--mute);font-weight:500}
+.use{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:4px 16px;border-top:1px solid var(--line);padding-top:10px}
+.use dt{font-weight:600;color:var(--leaf)}
+:root[data-theme=dark] .use dt{color:#8fd1a9}
+.use dd{margin:0 0 10px}
+.prec{background:light-dark(#fdf1dc,#3a2a10);border-radius:12px;padding:12px 14px}
+.src{font-size:13px;color:var(--mute)}
+@media(max-width:600px){.use{grid-template-columns:minmax(0,1fr)}.use dd{margin-bottom:12px}}
+</style>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="ft"><article class="fiche" id="fiche"></article></div>
+
+<style>
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding:22px 0 30px}
+footer a{color:var(--leaf)}
+</style>
+<footer><div class="wrap">Texte source : <i>al-Qānūn fī al-ṭibb</i> d'Ibn Sīnā (Avicenne, m. 1037), édition numérique du corpus <a href="https://github.com/OpenITI/0450AH" rel="noopener">OpenITI</a> (version Shamela 10706). Fiches rédigées en français par Medipedia à partir du texte arabe ; les références renvoient au Livre II, « Des remèdes simples ».</div></footer>
+
+<script>
+(async()=>{
+let D=[];
+try{D=await fetch('data/simples.json').then(r=>r.json())}catch(e){document.getElementById('res').innerHTML='<div class="empty">Impossible de charger les fiches.</div>';return}
+const DOM={tete:'Tête, oreilles, dents',yeux:'Yeux',poitrine:'Poitrine et cœur',digestion:'Digestion',bas:'Urines, intestins, sexualité',peau:'Peau et beauté',plaies:'Plaies et tumeurs',articulations:'Articulations et nerfs',fievres:'Fièvres',poisons:'Venins et poisons'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[ً-ٰٟ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/œ/g,'oe').replace(/æ/g,'ae');
+const SYN={migraine:'tete',cephalee:'tete',oeil:'vue',yeux:'vue',insomnie:'dormir',tousse:'toux'};
+const STOP=new Set(['de','la','le','les','du','des','mal','maux','contre','pour','et','un','une','au','aux','a','en']);
+for(const d of D){d.blob=norm([d.fr,d.ar,d.alias.join(' '),d.nature,d.resume,d.prec,d.usages.map(u=>u[1]).join(' ')].join(' '))}
+let dom='',q='';
+const $=id=>document.getElementById(id);
+$('dom').innerHTML='<button type="button" class="on" data-d="">Tout</button>'+Object.entries(DOM).map(([k,v])=>`<button type="button" data-d="${k}">${v}</button>`).join('');
+$('dom').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;dom=b.dataset.d;[...$('dom').children].forEach(x=>x.classList.toggle('on',x===b));render()});
+function score(d,terms){let s=0;for(const t of terms){if(norm(d.fr).includes(t)||norm(d.ar)===t||d.alias.some(a=>norm(a).includes(t)))s+=10;else if(d.blob.includes(t))s+=2;else return 0}return s}
+function hl(text,terms){let h=esc(text);for(const t of terms){if(t.length<3)continue;const re=new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');const n=norm(text);if(!n.includes(t))continue;h=h.replace(re,'<mark>$1</mark>')}return h}
+function render(){
+  const raw=norm(q).trim();const terms=raw?raw.split(/[\s,;']+/).filter(t=>t.length>1&&!STOP.has(t)).map(t=>SYN[t]||t):[];
+  let list=D.map(d=>({d,s:terms.length?score(d,terms):1})).filter(x=>x.s>0);
+  if(dom)list=list.filter(x=>x.d.usages.some(u=>u[0]===dom));
+  list.sort((a,b)=>b.s-a.s||a.d.fr.localeCompare(b.d.fr));
+  $('count').textContent=list.length+(list.length>1?' remèdes':' remède')+(dom?' · '+DOM[dom]:'')+(q?' · « '+q+' »':'');
+  $('res').innerHTML=list.length?list.map(({d})=>{const u=dom?d.usages.find(x=>x[0]===dom):null;const hit=terms.length&&!u?d.usages.find(x=>terms.every(t=>norm(x[1]).includes(t))):null;const line=u?u[1]:hit?hit[1]:d.resume;return `<button type="button" class="card" data-id="${d.id}"><div class="top"><h3>${esc(d.fr)}</h3><span class="ar" lang="ar">${esc(d.ar)}</span></div><p>${hl(line,terms)}</p><div class="tags">${d.usages.map(x=>`<span>${DOM[x[0]]}</span>`).join('')}</div></button>`}).join(''):'<div class="empty">Aucun remède trouvé parmi les fiches déjà rédigées. Essayez « toux », « estomac » ou « venin ».</div>';
+}
+$('res').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openF(c.dataset.id)});
+function openF(id){const d=D.find(x=>x.id===id);if(!d)return;const terms=norm(q).trim().split(/[\s,;']+/).filter(t=>t.length>2&&!STOP.has(t)).map(t=>SYN[t]||t);
+  $('fiche').innerHTML=`<div class="fh"><div><h2 id="ft">${esc(d.fr)}</h2><div class="ar" lang="ar">${esc(d.ar)}</div></div><button type="button" id="close" aria-label="Fermer la fiche">×</button></div><div class="fb"><p style="margin:0;font-size:17px">${hl(d.resume,terms)}</p><div class="nat"><b>Nature selon les humeurs</b>${esc(d.nature)}</div><dl class="use" style="margin:0">${d.usages.map(u=>`<dt>${DOM[u[0]]}</dt><dd>${hl(u[1],terms)}</dd>`).join('')}</dl>${d.prec?`<div class="prec"><b>Précautions selon le texte</b><br>${esc(d.prec)}</div>`:''}<div class="src">Source : Canon de la médecine, Livre II (Remèdes simples), lettre ${esc(d.lettre)}, article « <span class="ar" lang="ar">${esc(d.ar)}</span> ». Résumé fidèle, non littéral.</div></div>`;
+  $('ov').classList.add('open');$('close').focus();$('close').onclick=closeF;}
+function closeF(){$('ov').classList.remove('open')}
+$('ov').addEventListener('click',e=>{if(e.target.id==='ov')closeF()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeF()});
+$('f').addEventListener('submit',e=>{e.preventDefault();q=$('q').value;render()});
+$('q').addEventListener('input',()=>{q=$('q').value;render()});
+$('sample').textContent='Production en cours : '+D.length+' remèdes sur environ 790 du Livre II.';
+render();
+})();
+</script>
 </body>
 </html>
