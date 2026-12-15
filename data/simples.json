@@ -1647,7 +1647,9 @@
 "ar": "أنجرة",
 "alias": [
 "anjura",
-"urtica"
+"urtica",
+"qurays",
+"قريص"
 ],
 "lettre": "Alif",
 "nature": "Chaude au début du 3e degré, sèche au 2e ; graines moins sèches.",
@@ -2955,7 +2957,10 @@
 "alias": [
 "bawraq",
 "natron",
-"nitrum"
+"nitrum",
+"natron",
+"natrun",
+"نطرون"
 ],
 "lettre": "Bāʾ",
 "nature": "Chaud et sec à la fin du 2e degré, vers le 3e.",
@@ -3777,7 +3782,10 @@
 "ar": "بقلة الحمقاء",
 "alias": [
 "baqlat al-hamqa",
-"portulaca oleracea"
+"portulaca oleracea",
+"farfakh",
+"فرفخ",
+"baqla hamqa"
 ],
 "lettre": "Bāʾ",
 "nature": "Froid au 3e degré, humide à la fin du 2e.",
@@ -4463,7 +4471,9 @@
 "alias": [
 "jawz al-tarfa",
 "kazmazak",
-"tamarix"
+"tamarix",
+"kazmazak",
+"كزمازك"
 ],
 "lettre": "Jīm",
 "nature": "Proche du tempéré, sec au 1er degré.",
@@ -4673,7 +4683,9 @@
 "ar": "جدوار",
 "alias": [
 "jadwar",
-"curcuma zedoaria"
+"curcuma zedoaria",
+"zarwar",
+"زردوار"
 ],
 "lettre": "Jīm",
 "nature": "Non précisé (chaud).",
@@ -6752,7 +6764,9 @@
 "ar": "حبة الخضراء",
 "alias": [
 "habbat al-khadra",
-"pistacia terebinthus"
+"pistacia terebinthus",
+"butm",
+"بطم"
 ],
 "lettre": "Ḥāʾ",
 "nature": "Chaud ; sec au 3e degré une fois mûr.",
@@ -7856,7 +7870,8 @@
 "ar": "كبر",
 "alias": [
 "kabar",
-"capparis spinosa"
+"capparis spinosa",
+"kabar"
 ],
 "lettre": "Kāf",
 "nature": "Chaud et sec au 2e degré.",
@@ -8324,7 +8339,9 @@
 "ar": "لسان الثور",
 "alias": [
 "lisan al-thawr",
-"borago officinalis"
+"borago officinalis",
+"kazuran",
+"كازوران"
 ],
 "lettre": "Lām",
 "nature": "Non précisé (tempérée).",
@@ -9896,7 +9913,9 @@
 "alias": [
 "nabq",
 "sidr",
-"ziziphus spina-christi"
+"ziziphus spina-christi",
+"سدر",
+"nabq"
 ],
 "lettre": "Nūn",
 "nature": "Desséchant et subtil.",
@@ -10802,7 +10821,10 @@
 "alias": [
 "sunbul",
 "nardostachys jatamansi",
-"valeriana celtica"
+"valeriana celtica",
+"nardin",
+"ناردين",
+"nard rumi"
 ],
 "lettre": "Sīn",
 "nature": "Chaud au 1er degré, sec au 2e.",
@@ -11038,7 +11060,11 @@
 "ar": "عصا الراعي",
 "alias": [
 "'asa al-ra'i",
-"polygonum"
+"polygonum",
+"batbat",
+"بطباط",
+"barsiyan daru",
+"برسيان دارو"
 ],
 "lettre": "ʿAyn",
 "nature": "Non précisé (astringente, aqueuse).",
@@ -11516,7 +11542,10 @@
 "ar": "عنب",
 "alias": [
 "'inab",
-"vitis vinifera"
+"vitis vinifera",
+"raisin sec",
+"zabib",
+"زبيب"
 ],
 "lettre": "ʿAyn",
 "nature": "Peau froide et sèche, pulpe chaude et humide, pépins froids et secs.",
@@ -12473,7 +12502,9 @@
 "ar": "قنطوريون",
 "alias": [
 "qantaryun",
-"centaurium erythraea"
+"centaurium erythraea",
+"'aziz",
+"عزيز"
 ],
 "lettre": "Qāf",
 "nature": "Chaude et sèche.",
@@ -13095,7 +13126,9 @@
 "ar": "قثاء الحمار",
 "alias": [
 "qiththa' al-himar",
-"ecballium elaterium"
+"ecballium elaterium",
+"sfidus",
+"سفيدوس"
 ],
 "lettre": "Qāf",
 "nature": "Non précisé.",
@@ -13265,7 +13298,9 @@
 "ar": "قت",
 "alias": [
 "qatt",
-"medicago sativa"
+"medicago sativa",
+"ratba",
+"رطبة"
 ],
 "lettre": "Qāf",
 "nature": "Non précisé.",
@@ -14151,7 +14186,9 @@
 "ar": "شلجم",
 "alias": [
 "shaljam",
-"brassica rapa"
+"brassica rapa",
+"'an'ili",
+"عنعيلي"
 ],
 "lettre": "Shīn",
 "nature": "Chaud au 2e degré, humide au 1er.",
@@ -15244,7 +15281,9 @@
 "ar": "خلاف",
 "alias": [
 "khilaf",
-"salix"
+"salix",
+"safsaf",
+"صفصاف"
 ],
 "lettre": "Khāʾ",
 "nature": "Non précisé (astringent).",
@@ -15919,5 +15958,138 @@
 ],
 "prec": "",
 "key": "27.9"
+},
+{
+"id": "huiles-medicinales",
+"fr": "Huiles médicinales",
+"ar": "دهن",
+"alias": [
+"duhn",
+"huiles",
+"huile d'amande",
+"huile de rose",
+"huile de camomille",
+"huile de myrte",
+"huile de ricin"
+],
+"lettre": "Dāl",
+"nature": "Variable selon la plante : huiles d'iris et de jasmin chaudes au 3e degré ; huiles de rose, de coing et de pomme rafraîchissantes et astringentes ; huile de camomille tempérée.",
+"resume": "Avicenne passe en revue les huiles simples (la préparation et les huiles composées sont renvoyées au formulaire). Chacune garde les qualités de sa plante.",
+"usages": [
+[
+"peau",
+"Huile de myrte : fortifie et noircit les cheveux ; huile d'amande amère au miel contre les rides et les taches ; huile de ricin contre le vitiligo."
+],
+[
+"plaies",
+"Huile d'iris : résout les vieilles indurations ; huile de myrte contre les ulcères ; huile de ricin contre la gale."
+],
+[
+"articulations",
+"Huiles de laurier et de rue : calment les douleurs anciennes et dissipent les gaz."
+],
+[
+"tete",
+"Huile de camomille : calme les douleurs ; huile de violette, rafraîchissante, contre la céphalée chaude."
+],
+[
+"digestion",
+"Huiles de coing et de pomme : astringentes et rafraîchissantes."
+]
+],
+"prec": "Usage externe surtout ; l'huile de ricin bue est un purgatif fort.",
+"key": "3.22"
+},
+{
+"id": "plante-proche-de-l-armoise",
+"fr": "Plante proche de l'armoise (sans nom)",
+"ar": "",
+"alias": [
+"armoise",
+"morelle"
+],
+"lettre": "Jīm",
+"nature": "Non précisé.",
+"resume": "Entrée sans titre : remède dont la force rappelle l'armoise associée à la morelle. Il ouvre et dissipe les gaz.",
+"usages": [
+[
+"digestion",
+"Dissout les humidités collantes de l'estomac ; très utile à l'estomac des enfants."
+],
+[
+"bas",
+"Contre les gaz de l'utérus."
+]
+],
+"prec": "",
+"key": "2.22"
+},
+{
+"id": "trichomanes",
+"fr": "Trichomanès (capillaire noir)",
+"ar": "طرفحوماس",
+"alias": [
+"tarfahumas",
+"asplenium trichomanes"
+],
+"lettre": "Ṭāʾ",
+"nature": "Non précisé.",
+"resume": "Petite fougère qui pousse avec le capillaire, aux feuilles de lentille rangées de part et d'autre de tiges noires. Elle agirait comme le capillaire.",
+"usages": [
+[
+"poitrine",
+"Comme le capillaire, pour la poitrine (tradition)."
+],
+[
+"peau",
+"Comme le capillaire, pour les cheveux (tradition)."
+]
+],
+"prec": "",
+"key": "8.23"
+},
+{
+"id": "tragium",
+"fr": "Tragium (plante de Crète)",
+"ar": "طراغيون",
+"alias": [
+"taraghiyun",
+"tragium"
+],
+"lettre": "Ṭāʾ",
+"nature": "Non précisé (attractive).",
+"resume": "Plante de Crète dont feuilles, fruits et gomme attirent ; on disait que les chèvres blessées s'en servaient pour faire sortir les flèches.",
+"usages": [
+[
+"plaies",
+"En cataplasme au vin, fait sortir épines et échardes."
+],
+[
+"bas",
+"Contre l'urine goutte à goutte et les calculs de la vessie ; fait venir les règles."
+]
+],
+"prec": "",
+"key": "8.29"
+},
+{
+"id": "ephedra",
+"fr": "Éphédra (raisin de mer)",
+"ar": "طراغيون آخر",
+"alias": [
+"taraghiyun akhar",
+"ephedra"
+],
+"lettre": "Ṭāʾ",
+"nature": "Non précisé (astringent).",
+"resume": "Petite plante sans feuilles des rivages, aux petites baies rouges astringentes.",
+"usages": [
+[
+"bas",
+"Contre la diarrhée ancienne et les pertes utérines anciennes (Dioscoride)."
+]
+],
+"prec": "L'éphédra contient de l'éphédrine : dangereuse pour le cœur, ne pas consommer.",
+"key": "8.30"
 }
 ]
