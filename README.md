@@ -19,8 +19,31 @@ Texte arabe : édition numérique du corpus [OpenITI](https://github.com/OpenITI
 
 Site statique, sans serveur :
 - `index.html` : l'application ;
-- `data/simples.json` : les fiches (une par remède).
+- `data/simples.json` : les fiches (une par remède) ;
+- `fonts/` : les polices (Literata, Inter, Amiri), hébergées sur le site plutôt que chez Google ;
+- `og.png` : l'image d'aperçu pour les partages sur les réseaux.
 
-Publication automatique sur GitHub Pages à chaque mise à jour de `main` (`.github/workflows/static.yml`).
+Chaque fiche a sa propre adresse, à partager : par exemple `https://ayohsan.github.io/medipedia/#gingembre`.
+
+Publication automatique sur GitHub Pages à chaque mise à jour de `main` (`.github/workflows/static.yml`), après vérification des fiches.
 
 Pour tester en local : `python3 -m http.server` puis ouvrir http://localhost:8000.
+
+## Ajouter ou corriger une fiche
+
+Chaque fiche de `data/simples.json` contient :
+
+| Champ | Contenu |
+|---|---|
+| `id` | identifiant unique en minuscules avec tirets (`gingembre`), utilisé dans l'adresse de la fiche |
+| `fr` | nom français, unique (ajouter une précision entre parenthèses en cas d'homonyme) |
+| `ar` | nom arabe tel qu'il figure dans le texte |
+| `alias` | autres noms (translittération, nom latin) |
+| `lettre` | lettre de l'article dans le Livre II |
+| `nature` | nature selon les humeurs |
+| `resume` | résumé en une ou deux phrases |
+| `usages` | liste de `[partie du corps, usage]` ; parties possibles : `tete`, `yeux`, `poitrine`, `digestion`, `bas`, `peau`, `plaies`, `articulations`, `fievres`, `poisons` |
+| `prec` | précautions mentionnées (`""` s'il n'y en a pas) |
+| `voir` | facultatif : liste d'`id` de fiches liées (renvois du texte) |
+
+Avant d'envoyer une modification, vérifier les fiches avec `node scripts/verifier-fiches.mjs`. La même vérification tourne sur chaque pull request et bloque la publication en cas d'erreur.
