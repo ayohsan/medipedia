@@ -3,6 +3,7 @@ name: Déploiement GitHub Pages
 on:
   push:
     branches: ["main"]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -10,12 +11,20 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: "pages"
-  cancel-in-progress: false
-
 jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier les fiches
+        run: node scripts/verifier-fiches.mjs
+
   deploy:
+    if: github.event_name != 'pull_request'
+    needs: verifier
+    concurrency:
+      group: "pages"
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -23,7 +32,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Préparer le site
-        run: mkdir _site && cp index.html _site/ && cp -r data _site/
+        run: mkdir _site && cp index.html og.png _site/ && cp -r data fonts _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

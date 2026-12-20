@@ -2533,7 +2533,10 @@
 "resume": "Fleur du colchique (surinjan) ; voir colchique.",
 "usages": [],
 "prec": "Le colchique est très toxique.",
-"key": "0.68"
+"key": "0.68",
+"voir": [
+"colchique"
+]
 },
 {
 "id": "atmat",
@@ -2567,7 +2570,10 @@
 "resume": "Arbre traité à la lettre ghayn (« gharab »).",
 "usages": [],
 "prec": "",
-"key": "0.70"
+"key": "0.70",
+"voir": [
+"peuplier-blanc"
+]
 },
 {
 "id": "riz",
@@ -2655,7 +2661,7 @@
 },
 {
 "id": "millepertuis",
-"fr": "Millepertuis",
+"fr": "Millepertuis (ufariqun)",
 "ar": "أوفاريقون",
 "alias": [
 "ufariqun",
@@ -5258,7 +5264,7 @@
 },
 {
 "id": "millepertuis-2",
-"fr": "Millepertuis",
+"fr": "Millepertuis (hayufariqun)",
 "ar": "هيوفاريقون",
 "alias": [
 "hayufariqun",
@@ -11565,7 +11571,7 @@
 },
 {
 "id": "pivoine",
-"fr": "Pivoine",
+"fr": "Pivoine (ʿūd al-ṣalīb)",
 "ar": "عود الصليب",
 "alias": [
 "'ud al-salib",
@@ -12010,7 +12016,7 @@
 },
 {
 "id": "pivoine-2",
-"fr": "Pivoine",
+"fr": "Pivoine (fāwāniyā)",
 "ar": "فاوانيا",
 "alias": [
 "fawaniya",
